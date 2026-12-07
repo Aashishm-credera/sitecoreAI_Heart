@@ -1,0 +1,40 @@
+﻿---
+ID: "7395f9e5-891a-4d26-9aa5-fb3a2a9d9127"
+Parent: "a5625d96-57ae-4faa-b0b5-dd757c936aac"
+Template: "a5625d96-57ae-4faa-b0b5-dd757c936aac"
+Path: /sitecore/templates/Feature/AHA/Page Content/Emergency Callout/Emergency Callout Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {08452519-7821-4BEF-9663-978BAAE8CEDC}
+    {A5625D96-57AE-4FAA-B0B5-DD757C936AAC}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "71fc034e-694e-49ca-8f6d-23da70d02cc4"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261023T050938Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "938f4ba7-b743-4b78-8262-2e8f4c9faace"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261127T100512Z

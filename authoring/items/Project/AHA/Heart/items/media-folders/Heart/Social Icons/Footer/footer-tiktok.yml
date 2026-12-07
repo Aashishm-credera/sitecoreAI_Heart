@@ -1,0 +1,60 @@
+﻿---
+ID: "3d982240-ba99-4436-af02-7288fab93af0"
+Parent: "5b70575c-9cba-46e5-a467-0f453e8868be"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/AHA/Heart/Social Icons/Footer/footer-tiktok"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/3D982240BA994436AF027288FAB93AF0.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 28
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "cc56bd2b-3290-4189-bea6-aa418dc6012d"
+  Value: PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAyOCAyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlNvY2lhbCBidXR0b24gLyBUaWtUb2siPgo8ZyBpZD0iSWNvbiI+CjxtYXNrIGlkPSJtYXNrMF8zNTI2MV8zOTI1IiBzdHlsZT0ibWFzay10eXBlOmFscGhhIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSI0IiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiPgo8ZyBpZD0iR2x5cGggbWFzayI+CjxnIGlkPSJJY29uL01pc2MvU29jaWFsIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTE4LjIyNzIgNEgxNC44NTY2VjE3LjYyMzJDMTQuODU2NiAxOS4yNDY0IDEzLjU2MDIgMjAuNTc5NyAxMS45NDcgMjAuNTc5N0MxMC4zMzM3IDIwLjU3OTcgOS4wMzczMiAxOS4yNDY0IDkuMDM3MzIgMTcuNjIzMkM5LjAzNzMyIDE2LjAyOSAxMC4zMDQ5IDE0LjcyNDYgMTEuODYwNiAxNC42NjY3VjExLjI0NjRDOC40MzIzNSAxMS4zMDQzIDUuNjY2NzUgMTQuMTE1OSA1LjY2Njc1IDE3LjYyMzJDNS42NjY3NSAyMS4xNTk0IDguNDg5OTYgMjQgMTEuOTc1OCAyNEMxNS40NjE2IDI0IDE4LjI4NDggMjEuMTMwNCAxOC4yODQ4IDE3LjYyMzJWMTAuNjM3N0MxOS41NTI0IDExLjU2NTIgMjEuMTA4IDEyLjExNTkgMjIuNzUwMSAxMi4xNDQ5VjguNzI0NjRDMjAuMjE1IDguNjM3NjggMTguMjI3MiA2LjU1MDcyIDE4LjIyNzIgNFoiIGZpbGw9IiM1QjVBNTciLz4KPC9nPgo8L2c+CjwvbWFzaz4KPGcgbWFzaz0idXJsKCNtYXNrMF8zNTI2MV8zOTI1KSI+CjxyZWN0IGlkPSJDb2xvdXIiIHg9IjQiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzc5Nzg3NSIvPgo8L2c+CjwvZz4KPC9nPgo8L3N2Zz4K
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 897
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5d97472e-4487-49cc-8a7f-94a8637be823"
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 28
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T123320Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: TikTok
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a7ba2cab-72a8-4c89-8c9b-371e42a15cde"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T123922Z

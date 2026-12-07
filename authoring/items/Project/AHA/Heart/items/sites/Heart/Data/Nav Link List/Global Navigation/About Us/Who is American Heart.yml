@@ -1,0 +1,34 @@
+﻿---
+ID: "ca2d7d59-96e1-4948-8e03-42433c4257a6"
+Parent: "cf439872-4b5c-4777-9fcd-bfbcdef9ae4b"
+Template: "de2c31e3-9b13-44cc-b470-c036e28bd50e"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/About Us/Who is American Heart
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b4fda17a-3dc1-423d-9adc-d41cfd5b3a50"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T113438Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c8485f38-e779-47c4-afbd-df5a7e6a1ecc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d2942a0e-3d78-445a-96aa-41374d4af4a7"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Who is American Heart" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T113438Z

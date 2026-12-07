@@ -1,0 +1,41 @@
+﻿---
+ID: "ab9ee15f-2a6a-4646-8454-0c86cf660392"
+Parent: "1f354cbf-3aa3-4f8c-ba7f-40ece896a7f4"
+Template: "de2c31e3-9b13-44cc-b470-c036e28bd50e"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Footer/Column 3/For Youth
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "69e3e552-532e-4c05-b5ed-4b7725d6600f"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "9dfe3747-9ca8-424d-ba6c-13d299640a33"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: For Youth
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T140201Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "95e3f2c1-548e-4750-9f9d-bf658c29d2fc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d2942a0e-3d78-445a-96aa-41374d4af4a7"
+      Hint: PrimaryLink
+      Value: |
+        <link text="For Youth" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142733Z

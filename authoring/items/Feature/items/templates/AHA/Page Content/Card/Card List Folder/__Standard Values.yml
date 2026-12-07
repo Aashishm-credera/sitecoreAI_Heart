@@ -1,0 +1,40 @@
+﻿---
+ID: "c8123ead-b895-4692-b44f-c1cc71ff0d2f"
+Parent: "89950ff9-ac8e-4dc5-b705-cb9e86f83319"
+Template: "89950ff9-ac8e-4dc5-b705-cb9e86f83319"
+Path: /sitecore/templates/Feature/AHA/Page Content/Card/Card List Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {29FA3689-ACE8-447C-9D5A-6FD74B316CB6}
+    {89950FF9-AC8E-4DC5-B705-CB9E86F83319}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "db888bb2-ee14-4752-a7ce-f2d7fb746a16"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261111T105955Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "32e157fe-4027-406f-aa74-0236477ce760"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261125T084328Z

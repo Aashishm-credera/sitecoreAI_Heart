@@ -1,0 +1,41 @@
+﻿---
+ID: "10d5b2ae-7c50-43ca-af45-3fa1f5e61522"
+Parent: "d297abe2-b15c-4e46-a216-50f735397c4a"
+Template: "9baeb4cb-a8b9-461a-9c3e-9ca94894fe7c"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Footer/Column 1/Utility Links/American Heart Sites
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "43e395b2-ca1e-4641-8cf1-a24865b792db"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "7770d2bb-3678-4407-994b-d45df53d8f30"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: American Heart Sites
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T140159Z
+    - ID: "41dd653a-5939-455e-ae46-c22893b25610"
+      Hint: SecondaryLink
+      Value: |
+        <link text="American Heart Sites" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c8566e26-2448-49fe-a757-0e402dc32ca5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142733Z

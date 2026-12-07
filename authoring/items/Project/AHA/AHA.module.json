@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.AHA",
+  "references": ["Foundation.AHA", "Feature.AHA"],
+  "items": {
+    "includes": [
+      {
+        "name": "module",
+        "path": "/sitecore/system/settings/Project/AHA",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "templates",
+        "path": "/sitecore/templates/Project/AHA",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "branches",
+        "path": "/sitecore/templates/Branches/Project/AHA",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "media-folders",
+        "path": "/sitecore/Media Library/Project/AHA",
+        "rules": [
+          {
+            "path": "/shared",
+            "scope": "SingleItem",
+            "allowedPushOperations": "CreateOnly"
+          },
+          {
+            "path": "*",
+            "scope": "Ignored"
+          }
+        ]
+      },
+      {
+        "name": "renderings",
+        "path": "/sitecore/Layout/Renderings/Project/AHA",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "placeholder-settings",
+        "path": "/sitecore/Layout/Placeholder Settings/Project/AHA",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "root",
+        "path": "/sitecore/content/AHA",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "grid-tailwind",
+        "path": "/sitecore/system/Settings/Feature/Experience Accelerator/GridTailwind/Tailwind Grid Definition",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateAndUpdate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+﻿---
+ID: "ad7102d8-c87a-4fae-a3b8-d7f9543c9173"
+Parent: "851d7c33-ca9e-4800-bd66-dfbfcb57e25b"
+Template: "a42270a3-4a3e-48dd-a1a5-cf08024e3db6"
+Path: /sitecore/content/AHA/Heart/Data/Image Lists/Global Footer/Partner Logos
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T120409Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "40e4ad37-0863-4bef-9563-203a61ba3b1f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142014Z

@@ -1,0 +1,41 @@
+﻿---
+ID: "ef14e8b0-eeb8-4cb3-89f6-7b327d6ecb6f"
+Parent: "eaa31fd9-cbc6-4bcd-b3ef-0c929b034c76"
+Template: "9baeb4cb-a8b9-461a-9c3e-9ca94894fe7c"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Footer/Column 3/For Education/School Volunteer Clubs
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "c02888a3-1f80-4793-9b4c-f007597678a7"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "a7504d7d-1098-4347-891e-09f17fd35e2f"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: School Volunteer Clubs
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T140201Z
+    - ID: "41dd653a-5939-455e-ae46-c22893b25610"
+      Hint: SecondaryLink
+      Value: |
+        <link text="School Volunteer Clubs" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ea605708-8ed2-4399-b895-1f6c1d2b3d6f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142733Z

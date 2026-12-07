@@ -1,0 +1,34 @@
+﻿---
+ID: "c5b21604-1a54-4f3b-90a6-60779f059b31"
+Parent: "e0352679-e46f-4bc6-a3b5-d18287739a64"
+Template: "9baeb4cb-a8b9-461a-9c3e-9ca94894fe7c"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/About Us/About Us Links/Careers
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a1904ed4-50cc-4fd8-9f49-5a45c7bc0b4f"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T113438Z
+    - ID: "41dd653a-5939-455e-ae46-c22893b25610"
+      Hint: SecondaryLink
+      Value: |
+        <link text="Careers" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "20415b02-98ea-4f2e-a0ae-54fa958626d5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T113438Z

@@ -1,0 +1,1422 @@
+{
+  "type": {
+    "display": {
+      "font-family": {
+        "$type": "string",
+        "$value": "Lub Dub",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:223:23",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--type-display-font-family)"
+          },
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+            "targetVariableName": "font/family/lub-dub",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 72,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:223:25",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--type-display-font-size)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:036db2a9913bec6c5eacdbc6999d57de8842fad7/-1:-1",
+            "targetVariableName": "font/size/72",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 120,
+        "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:223:26",
+          "com.figma.codeSyntax": {
+            "WEB": "var(--type-display-line-height)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1ea2cc9f5e72cc9eebd7ac750d3c41653aafbedf/-1:-1",
+            "targetVariableName": "font/line-height/120",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 700,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:228:10",
+          "com.figma.codeSyntax": {
+            "WEB": "var(--type-display-font-weight)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+            "targetVariableName": "font/weight/bold",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "string",
+        "$value": "normal",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:228:11",
+          "com.figma.codeSyntax": {
+            "WEB": "var(--type-display-font-style)"
+          },
+          "com.figma.type": "string",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+            "targetVariableName": "font/style/normal",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "title": {
+      "lg": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:27",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-lg-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 56,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:29",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-lg-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:07dae37ddd441a86ddc5020abb5d00adc4ca92b2/-1:-1",
+              "targetVariableName": "font/size/56",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 120,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:30",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-lg-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1ea2cc9f5e72cc9eebd7ac750d3c41653aafbedf/-1:-1",
+              "targetVariableName": "font/line-height/120",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:13",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-lg-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:14",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-lg-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "md": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:31",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-md-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 48,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:33",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-md-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:eb2ea770600661f19e56e94b6f8c45765ab9f7bc/-1:-1",
+              "targetVariableName": "font/size/48",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 120,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:34",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-md-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1ea2cc9f5e72cc9eebd7ac750d3c41653aafbedf/-1:-1",
+              "targetVariableName": "font/line-height/120",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:16",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-md-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:17",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-title-md-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "lg": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:35",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-lg-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 32,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:37",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-lg-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e38d3d99ef3009e1d0d32e43c3dbb7f2c6846a07/-1:-1",
+              "targetVariableName": "font/size/32",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 120,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:38",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-lg-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1ea2cc9f5e72cc9eebd7ac750d3c41653aafbedf/-1:-1",
+              "targetVariableName": "font/line-height/120",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:19",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-lg-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:20",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-lg-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "md": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:39",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-md-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:41",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-md-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:870e2b736ee80cf3c72120aaacb2355f422c7766/-1:-1",
+              "targetVariableName": "font/size/24",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 130,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:42",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-md-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e807027bde48bafe126d9ba4102e7f537ca6b141/-1:-1",
+              "targetVariableName": "font/line-height/130",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:22",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-md-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:23",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-md-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "sm": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:43",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-sm-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:45",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-sm-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:80319f5263eb8684c5c9d6869b93622d45e7b1dc/-1:-1",
+              "targetVariableName": "font/size/20",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 130,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:46",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-sm-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e807027bde48bafe126d9ba4102e7f537ca6b141/-1:-1",
+              "targetVariableName": "font/line-height/130",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:25",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-sm-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:26",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-sm-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "xs": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:47",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-xs-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:49",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-xs-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:466049272fa2d98bd039e794e277ec32e3c6c960/-1:-1",
+              "targetVariableName": "font/size/16",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 160,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:50",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-xs-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:06a86d9b69ce69a1cdf4db8a995f9b9c78aa0c3f/-1:-1",
+              "targetVariableName": "font/line-height/160",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:28",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-xs-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:29",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-header-xs-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      }
+    },
+    "body": {
+      "lg": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:51",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-lg-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:53",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-lg-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:80319f5263eb8684c5c9d6869b93622d45e7b1dc/-1:-1",
+              "targetVariableName": "font/size/20",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 160,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:54",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-lg-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:06a86d9b69ce69a1cdf4db8a995f9b9c78aa0c3f/-1:-1",
+              "targetVariableName": "font/line-height/160",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 500,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:31",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-lg-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+              "targetVariableName": "font/weight/medium",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:32",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-lg-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 500,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:34",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+                "targetVariableName": "font/weight/medium",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:35",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold-italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:37",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-bold-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:38",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-bold-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:2",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-bold-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "normal",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:3",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-lg-bold-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+                "targetVariableName": "font/style/normal",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      },
+      "md": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:55",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-md-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:57",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-md-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:466049272fa2d98bd039e794e277ec32e3c6c960/-1:-1",
+              "targetVariableName": "font/size/16",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 160,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:58",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-md-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:06a86d9b69ce69a1cdf4db8a995f9b9c78aa0c3f/-1:-1",
+              "targetVariableName": "font/line-height/160",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 500,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:40",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-md-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+              "targetVariableName": "font/weight/medium",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:41",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-md-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 500,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:43",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+                "targetVariableName": "font/weight/medium",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:44",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold-italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:46",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-bold-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:47",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-bold-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:4",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-bold-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "normal",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:5",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-md-bold-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+                "targetVariableName": "font/style/normal",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      },
+      "sm": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:59",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-sm-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:61",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-sm-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:825601666ba1a50da4b509002d27570da88b0ee6/-1:-1",
+              "targetVariableName": "font/size/14",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 160,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:62",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-sm-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:06a86d9b69ce69a1cdf4db8a995f9b9c78aa0c3f/-1:-1",
+              "targetVariableName": "font/line-height/160",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 500,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:49",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-sm-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+              "targetVariableName": "font/weight/medium",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:50",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-body-sm-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 500,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:52",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+                "targetVariableName": "font/weight/medium",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:53",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold-italic": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:55",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-bold-italic-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "italic",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:228:56",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-bold-italic-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e11fea8b1abc100cb311c02df9a77fac82a74f74/-1:-1",
+                "targetVariableName": "font/style/italic",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        },
+        "bold": {
+          "font-weight": {
+            "$type": "number",
+            "$value": 700,
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:6",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-bold-font-weight)"
+              },
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+                "targetVariableName": "font/weight/bold",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          },
+          "font-style": {
+            "$type": "string",
+            "$value": "normal",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:231:7",
+              "com.figma.codeSyntax": {
+                "WEB": "var(--type-body-sm-bold-font-style)"
+              },
+              "com.figma.type": "string",
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+                "targetVariableName": "font/style/normal",
+                "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+                "targetVariableSetName": "Primitives"
+              }
+            }
+          }
+        }
+      }
+    },
+    "label": {
+      "lg": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:63",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-lg-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:65",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-lg-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:466049272fa2d98bd039e794e277ec32e3c6c960/-1:-1",
+              "targetVariableName": "font/size/16",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 100,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:66",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-lg-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a683aa9f959eb6861d2952d42165cf19cbf7bd03/-1:-1",
+              "targetVariableName": "font/line-height/100",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:58",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-lg-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5f29c9d312e79967e46eb16ec132074e4b8900e3/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:59",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-lg-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      },
+      "sm": {
+        "font-family": {
+          "$type": "string",
+          "$value": "Lub Dub",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:67",
+            "com.figma.scopes": [
+              "FONT_FAMILY"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-sm-font-family)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:065a7b61a5446ef6366f05f1e4e400471ccad2da/-1:-1",
+              "targetVariableName": "font/family/lub-dub",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:69",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-sm-font-size)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:825601666ba1a50da4b509002d27570da88b0ee6/-1:-1",
+              "targetVariableName": "font/size/14",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 100,
+          "$description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:223:70",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-sm-line-height)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a683aa9f959eb6861d2952d42165cf19cbf7bd03/-1:-1",
+              "targetVariableName": "font/line-height/100",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 500,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:61",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-sm-font-weight)"
+            },
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:61461f0f8c1c52deab82d1ce30f61d455c57c9d3/-1:-1",
+              "targetVariableName": "font/weight/medium",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "normal",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:228:62",
+            "com.figma.codeSyntax": {
+              "WEB": "var(--type-label-sm-font-style)"
+            },
+            "com.figma.type": "string",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ec4681a2bea8360cb5495dd2749d29b224d1947e/-1:-1",
+              "targetVariableName": "font/style/normal",
+              "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+              "targetVariableSetName": "Primitives"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "md"
+  }
+}

@@ -1,0 +1,54 @@
+# Frontend checks for the Next.js head app (headapps/aha-sites) only.
+#
+# Lint, formatting, types, unit tests, design tokens, icons, the Storybook build, and Storybook's
+# accessibility and interaction tests. It builds nothing that gets deployed, needs no Sitecore
+# credentials or service connection, and never looks at authoring/, local-containers/ or the
+# release pipelines. Deployments stay in arc-head-standard-release.yml.
+#
+# Setup in Azure DevOps (once):
+#   1. Pipelines > New pipeline > Azure Repos Git > heart-scai > Existing Azure Pipelines YAML file
+#      > /.pipelines/aha-sites-frontend-checks.yml. Save it as "aha-sites frontend checks".
+#   2. Repos > Branches > develop > Branch policies > Build validation > add this pipeline.
+#      Path filter: /headapps/aha-sites/*; /.pipelines/aha-sites-frontend-checks.yml
+#      Trigger: Automatic. Policy requirement: Required (or Optional while the team adopts it).
+#      Repeat for main if PRs target it.
+#   Azure Repos ignores a YAML `pr:` trigger, so the branch policy in step 2 is what runs this on
+#   pull requests. The `trigger:` below covers pushes to the long-lived branches.
+
+name: '$(Build.SourceBranchName) frontend checks $(Date:yyyyMMdd)$(Rev:.r)'
+
+trigger:
+  branches:
+    include:
+      - 'develop'
+      - 'release/*'
+  paths:
+    include:
+      - 'headapps/aha-sites'
+      - '.pipelines/aha-sites-frontend-checks.yml'
+      - '.pipelines/templates/arc-frontend-checks-steps.yml'
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  APP_ROOT: '$(Build.SourcesDirectory)/headapps/aha-sites'
+  # Same Node.js version the rendering hosts are built with (.pipelines/variables/platform/*.json).
+  NODE_VERSION: '24.16.0'
+  npm_config_cache: '$(Pipeline.Workspace)/.npm'
+  PLAYWRIGHT_BROWSERS_PATH: '$(Pipeline.Workspace)/ms-playwright'
+  NEXT_TELEMETRY_DISABLED: '1'
+
+jobs:
+  - job: Verify
+    displayName: 'aha-sites frontend checks'
+    timeoutInMinutes: 30
+    steps:
+      - checkout: self
+        fetchDepth: 1
+        clean: true
+        
+      - template: templates/arc-frontend-checks-steps.yml
+        parameters:
+          appRoot: $(APP_ROOT)
+          nodeVersion: $(NODE_VERSION)

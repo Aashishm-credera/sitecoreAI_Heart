@@ -1,0 +1,78 @@
+﻿---
+ID: "d80eb296-3b9b-42ae-b950-863c6b01d3b3"
+Parent: "7c6c5aa9-378e-4ff6-99e5-3e1f61914185"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/AHA/Media/Image List
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: ImageList
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Apps/32x32/Pictures.png
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query ImageList($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        Heading: field(name: "Heading") { jsonValue }
+        Description: field(name: "Description") { jsonValue }
+        children(includeTemplateIDs: ["{E4F9264A-BDAE-4C58-BC7F-8F7C94C86122}"]) {
+          results {
+            id
+            name
+            ImageFile: field(name: "Image File") { jsonValue }
+            ImageCaption: field(name: "Image Caption") { jsonValue }
+            Link: field(name: "Link") { jsonValue }
+            Icon: field(name: "Icon") { jsonValue }
+            AriaLabel: field(name: "AriaLabel") { jsonValue }
+          }
+        }
+      }
+    }
+    
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: /sitecore/templates/Feature/AHA/Media/Image List/Image List
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{B62D5071-A232-490E-A3D0-1B93FC54FD45}"
+- ID: "b4bbc0be-7619-4678-b2f7-947d84aa77a9"
+  Hint: Content Dependencies
+  Value: "{B0B5B0CD-6445-4FAE-A989-6CA9C50CC29A}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='Image List Folder']"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f6395b0a-dddd-42c8-ab53-70df5f94a3ef"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "4711de7d-7bde-45fb-aa0f-2ad79365f7f8"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T124658Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ed2c7ea1-d163-447e-8c7b-7f9050e9197b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T141000Z

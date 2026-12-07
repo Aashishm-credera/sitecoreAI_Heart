@@ -1,0 +1,60 @@
+﻿---
+ID: "3929779c-7bb6-430b-95b4-896fb5d9de4d"
+Parent: "9f510f76-d9d0-4cfc-8da9-db98cecbf628"
+Template: "4e3dab6a-6013-4858-a9ca-ba79ee326aba"
+Path: /sitecore/content/AHA/Heart/Data/Language Switcher/Language Switcher/English
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00854d7e-1867-4c5d-9fec-9ada380bf01e"
+      Hint: LanguageCode
+      Value: en
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261112T063201Z
+    - ID: "3b270095-ee29-4eef-8311-01eedd6dbd99"
+      Hint: Label
+      Value: English
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "506cca9f-b5ef-4a77-bfe2-da3def989fac"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261112T073109Z
+- Language: es
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "00854d7e-1867-4c5d-9fec-9ada380bf01e"
+      Hint: LanguageCode
+      Value: en
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261112T073914Z
+    - ID: "3b270095-ee29-4eef-8311-01eedd6dbd99"
+      Hint: Label
+      Value: Inglés
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0f2ceb40-9c8c-4a2b-8af6-61a99b362513"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261112T074355Z

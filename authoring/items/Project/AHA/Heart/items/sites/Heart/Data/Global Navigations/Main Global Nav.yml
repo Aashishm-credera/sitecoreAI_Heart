@@ -1,0 +1,34 @@
+﻿---
+ID: "4644e784-c4e3-40e2-9834-9d116e1464b5"
+Parent: "21430872-95d2-4277-ab25-9fbc678610a4"
+Template: "5208bc30-56a3-46f3-b601-57eddd1e1f33"
+Path: /sitecore/content/AHA/Heart/Data/Global Navigations/Main Global Nav
+SharedFields:
+- ID: "700b79ac-b117-40df-80f9-6774e10f65a8"
+  Hint: Logo
+  Value: |
+    <image mediaid="9e23bb48-b7c7-446a-a5e8-ca93e209db47" alt="American Heart Association" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5f4d6465-3992-4d7e-8c75-5dd20facae71"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T091344Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cfaebccc-60d0-4d6c-991f-068c8688a2ed"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T093532Z

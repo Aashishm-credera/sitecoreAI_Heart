@@ -1,0 +1,38 @@
+﻿---
+ID: "05c4dd7c-c565-4f98-ab36-d9f6c8e7a23a"
+Parent: "159324ce-d94f-403f-83b2-9248b1d46273"
+Template: "de2c31e3-9b13-44cc-b470-c036e28bd50e"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/Explore Health Information/Staying Healthy
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b56d405a-edd1-439a-a6bc-c6ab11f7ed99"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T113432Z
+    - ID: "6253ffea-b86d-4364-9d4a-c9260818d5d2"
+      Hint: ViewAllLink
+      Value: |
+        <link text="" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1b5fda78-e842-4398-b8c1-c6b2055ca7b0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d2942a0e-3d78-445a-96aa-41374d4af4a7"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Staying Healthy" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T113432Z

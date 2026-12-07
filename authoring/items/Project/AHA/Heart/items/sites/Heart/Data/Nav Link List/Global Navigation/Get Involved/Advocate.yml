@@ -1,0 +1,34 @@
+﻿---
+ID: "2ebc6c68-a2d4-4384-b87b-9b3a834701d9"
+Parent: "bd29b9ec-501e-4c09-ae30-62bb1fa509b3"
+Template: "de2c31e3-9b13-44cc-b470-c036e28bd50e"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/Get Involved/Advocate
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "33532268-ea1b-4a3c-b39e-55341f4e5b78"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T113437Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b8122b1a-4766-4e6e-9b81-e8ed74074f18"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d2942a0e-3d78-445a-96aa-41374d4af4a7"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Advocate" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T113437Z

@@ -1,0 +1,60 @@
+﻿---
+ID: "c5766e63-700a-43e5-a065-a3b9e1883299"
+Parent: "5b70575c-9cba-46e5-a467-0f453e8868be"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/AHA/Heart/Social Icons/Footer/footer-facebook"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/C5766E63700A43E5A065A3B9E1883299.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 28
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "e3da4a1b-77ef-4588-815e-7186dd740985"
+  Value: PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAyOCAyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlNvY2lhbCBidXR0b24gLyBGYWNlYm9vayI+CjxnIGlkPSJJY29uIj4KPG1hc2sgaWQ9Im1hc2swXzM1MjYxXzM5MDAiIHN0eWxlPSJtYXNrLXR5cGU6YWxwaGEiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjQiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+CjxnIGlkPSJHbHlwaCBtYXNrIj4KPGcgaWQ9Ikljb24vTWlzYy9Tb2NpYWwiIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8zNTI2MV8zOTAwKSI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0yNCAxNEMyNCA4LjQ3NzE1IDE5LjUyMjkgNCAxNCA0QzguNDc3MTUgNCA0IDguNDc3MTUgNCAxNEM0IDE4Ljk5MTIgNy42NTY4NCAyMy4xMjgzIDEyLjQzNzUgMjMuODc4NVYxNi44OTA2SDkuODk4NDRWMTRIMTIuNDM3NVYxMS43OTY5QzEyLjQzNzUgOS4yOTA2MyAxMy45MzA1IDcuOTA2MjUgMTYuMjE0NiA3LjkwNjI1QzE3LjMwODQgNy45MDYyNSAxOC40NTMxIDguMTAxNTYgMTguNDUzMSA4LjEwMTU2VjEwLjU2MjVIMTcuMTkyMkMxNS45NSAxMC41NjI1IDE1LjU2MjUgMTEuMzMzNCAxNS41NjI1IDEyLjEyNVYxNEgxOC4zMzU5TDE3Ljg5MjYgMTYuODkwNkgxNS41NjI1VjIzLjg3ODVDMjAuMzQzMiAyMy4xMjgzIDI0IDE4Ljk5MTIgMjQgMTRaIiBmaWxsPSIjNUI1QTU3Ii8+CjwvZz4KPC9nPgo8L21hc2s+CjxnIG1hc2s9InVybCgjbWFzazBfMzUyNjFfMzkwMCkiPgo8cmVjdCBpZD0iQ29sb3VyIiB4PSI0IiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiM3OTc4NzUiLz4KPC9nPgo8L2c+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMzUyNjFfMzkwMCI+CjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQgNCkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 1023
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "2e08a51a-de55-486a-b819-76c781dacc84"
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 28
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T123341Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: Facebook
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a9db4328-a3fb-4667-a3ab-4f17267d64f0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T123853Z

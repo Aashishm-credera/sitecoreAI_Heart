@@ -1,0 +1,41 @@
+﻿---
+ID: "4984946d-c34a-49cc-b00e-f6dd8ade8de4"
+Parent: "cb094c17-3b48-4a7e-8736-86ddad79bbcf"
+Template: "9baeb4cb-a8b9-461a-9c3e-9ca94894fe7c"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Footer/Column 1/Primary Links/Find Help and Care
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "47fd00fd-471b-42c0-9eb5-4102d69348ed"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "ec3eae84-fb18-4623-9abc-18852f59590d"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Find Help & Care
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T140158Z
+    - ID: "41dd653a-5939-455e-ae46-c22893b25610"
+      Hint: SecondaryLink
+      Value: |
+        <link text="Find Help &amp; Care" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cc20bbf2-a733-4e2d-84f2-8c4417498398"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142732Z

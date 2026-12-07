@@ -1,0 +1,35 @@
+﻿---
+ID: "ba6d48a1-fc12-4bc9-bf48-7eba2990c945"
+Parent: "237cde73-1263-47f1-8d9e-c7019864aac8"
+Template: "237cde73-1263-47f1-8d9e-c7019864aac8"
+Path: /sitecore/templates/Feature/AHA/Navigation/Global Footer/Global Footer/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0930d18e-e2be-4102-8945-7b986cb0c845"
+      Hint: Logo
+      Value: |
+        <image mediaid="{09F26D95-BC28-4A11-9A6A-CFBA3443986B}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T114331Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9c9beeab-48c5-46e6-a85d-05f46617330d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T074620Z

@@ -1,0 +1,38 @@
+﻿---
+ID: "9902a974-c708-4ad9-b825-435099c489a9"
+Parent: "fae020dc-4e76-4592-83f7-9a7b2ca2017f"
+Template: "0f7a912a-d79c-4e85-ac93-3937ea176aa2"
+Path: /sitecore/content/AHA/Heart/Data/Description Text/Global Footer/Legal Footer
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261111T073534Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "26627cca-07c3-44e2-bb4f-1adeebf1eaa1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261111T075714Z
+    - ID: "e25c1df9-b278-4dcf-b680-e522b44f19a3"
+      Hint: Description
+      Value: |
+        <div class="ck-content"><p>©2026 American Heart Association, Inc. All rights reserved. Unauthorized use prohibited. The American Heart Association is a qualified 501(c)(3) tax-exempt organization. Tax ID Number: 13-5613797<br />*Red Dress™ DHHS | Go Red for Women® &amp; National Wear Red Day® are trademarks of American Heart Association, Inc.</p></div>

@@ -1,0 +1,30 @@
+﻿---
+ID: "68a287b4-2aa5-4693-8c26-13ffd7cc1aeb"
+Parent: "22c8e8a5-eccd-4960-94fa-881dea5bf8fc"
+Template: "d653bbc7-ac5b-4c41-835b-a4cef94e218a"
+Path: /sitecore/content/AHA/Heart/Data/Base Buttons/Global Navigation/Donate
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T093645Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1bc591b3-8acd-448f-bd4d-0dfc2a05671d"
+    - ID: "ba325f39-a19b-4693-930e-44d07dc0cb2b"
+      Hint: Link
+      Value: |
+        <link linktype="internal" id="28d3cfb2-67d9-4697-bd26-2c6989d26f2e" anchor="" querystring="" target="" class="" text="Donate" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T093938Z

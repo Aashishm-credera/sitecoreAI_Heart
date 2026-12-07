@@ -1,0 +1,41 @@
+﻿---
+ID: "11d95b98-72f5-4cca-b41f-1284428163bf"
+Parent: "ad7102d8-c87a-4fae-a3b8-d7f9543c9173"
+Template: "e4f9264a-bdae-4c58-bc7f-8f7c94c86122"
+Path: /sitecore/content/AHA/Heart/Data/Image Lists/Global Footer/Partner Logos/National Health Council
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "-100"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ba803ff8-79a7-4dcd-b0ca-1dd73372dcf5"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0f59ecc9-9ff3-48cf-b574-584ece78b6c2"
+      Hint: Image Caption
+      Value: National Health Council
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T120838Z
+    - ID: "5f9c5308-666f-4eca-bb98-b1fb37362f72"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fa161468-a119-4fe1-914b-c92e50ac387b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142014Z
+    - ID: "e34ad959-7db2-402c-b193-efbfb778baa0"
+      Hint: Image File
+      Value: |
+        <image mediaid="{A39ADA56-389E-4C62-ABCB-1332CFB31A64}" />

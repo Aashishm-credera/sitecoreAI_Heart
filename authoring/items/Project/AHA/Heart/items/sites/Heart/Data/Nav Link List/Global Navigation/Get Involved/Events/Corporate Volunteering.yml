@@ -1,0 +1,34 @@
+﻿---
+ID: "1623f0ba-40fa-438d-a0c8-49c2aaf6ec16"
+Parent: "397efaa7-68c0-4397-877e-75e8d37bcf96"
+Template: "9baeb4cb-a8b9-461a-9c3e-9ca94894fe7c"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/Get Involved/Events/Corporate Volunteering
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 700
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "21207657-390e-4c3e-b9b7-730d97b8e291"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T113436Z
+    - ID: "41dd653a-5939-455e-ae46-c22893b25610"
+      Hint: SecondaryLink
+      Value: |
+        <link text="Corporate Volunteering" linktype="internal" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "79bbaa83-ba33-483f-a48f-3d4c72c53531"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T113436Z

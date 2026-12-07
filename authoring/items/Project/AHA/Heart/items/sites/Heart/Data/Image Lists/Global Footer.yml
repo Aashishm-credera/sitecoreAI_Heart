@@ -1,0 +1,23 @@
+﻿---
+ID: "851d7c33-ca9e-4800-bd66-dfbfcb57e25b"
+Parent: "adaf46ac-9c92-4878-ab5b-da44f017241a"
+Template: "d6b6925c-d2dc-4e5b-ba76-40f306488c65"
+Path: /sitecore/content/AHA/Heart/Data/Image Lists/Global Footer
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T120338Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "44e1639a-14ae-4af6-bd51-f03cdef84d1f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T120338Z

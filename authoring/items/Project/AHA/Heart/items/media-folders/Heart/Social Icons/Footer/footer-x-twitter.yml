@@ -1,0 +1,60 @@
+﻿---
+ID: "d320ba23-6ee5-46a0-b82a-9e444ee47009"
+Parent: "5b70575c-9cba-46e5-a467-0f453e8868be"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/AHA/Heart/Social Icons/Footer/footer-x-twitter"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/D320BA236EE546A0B82A9E444EE47009.ashx?h=16&thn=1&w=16"
+- ID: "22eac599-f13b-4607-a89d-c091763a467d"
+  Hint: Width
+  Value: 28
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "5d25e31d-3838-49a6-b1ee-a4b10d1ba61d"
+  Value: PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAyOCAyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlNvY2lhbCBidXR0b24gLyBYIChUd2l0dGVyKSI+CjxnIGlkPSJJY29uIj4KPG1hc2sgaWQ9Im1hc2swXzM1MjYxXzM5MTIiIHN0eWxlPSJtYXNrLXR5cGU6YWxwaGEiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjQiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+CjxnIGlkPSJHbHlwaCBtYXNrIj4KPGcgaWQ9Ikljb24vTWlzYy9Tb2NpYWwiPgo8cGF0aCBpZD0iVmVjdG9yIiBkPSJNMTcuMTM4NSAyMi43NUwxMi43MjQyIDE2LjQ1OEw3LjE5ODAzIDIyLjc1SDQuODYwMTFMMTEuNjg3IDE0Ljk3OTNMNC44NjAxMSA1LjI1SDEwLjg2MjZMMTUuMDIzIDExLjE4MDFMMjAuMjM1OCA1LjI1SDIyLjU3MzhMMTYuMDYzNyAxMi42NjA4TDIzLjE0MSAyMi43NUgxNy4xMzg1Wk0xOS43NDIgMjAuOTc2MkgxOC4xNjgxTDguMjA3NjYgNy4wMjM4Nkg5Ljc4MTg1TDEzLjc3MTEgMTIuNjEwNUwxNC40NjA5IDEzLjU3OTlMMTkuNzQyIDIwLjk3NjJaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iIzVCNUE1NyIvPgo8L2c+CjwvZz4KPC9tYXNrPgo8ZyBtYXNrPSJ1cmwoI21hc2swXzM1MjYxXzM5MTIpIj4KPHJlY3QgaWQ9IkNvbG91ciIgeD0iNCIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNzk3ODc1Ii8+CjwvZz4KPC9nPgo8L2c+Cjwvc3ZnPgo=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 788
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "176b1982-90a4-4551-af62-fba9215022f5"
+- ID: "de2ca9e4-c117-4c8a-a139-1ff4b199d15a"
+  Hint: Height
+  Value: 28
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T123330Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: X/Twitter
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ed194503-a4cf-4d69-af64-15f291dd4050"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T123935Z

@@ -1,0 +1,132 @@
+{/*
+  The Global Navigation's Docs page. Autodocs is off for its stories: each one is a fixed bar
+  over a whole page, which a stacked Docs page cannot show. Keep this page about using the
+  component; ticket status lives in docs/GLOBAL-NAVIGATION.md.
+*/}
+
+import { ArgTypes, Meta } from '@storybook/addon-docs/blocks';
+import * as GlobalNavigationStories from './GlobalNavigation.stories';
+
+<Meta of={GlobalNavigationStories} />
+
+# Global Navigation
+
+The site's main menu. On desktop it is a floating bar under the Utility Navigation, with
+a mega menu behind each level 1 link. Below 1024px it becomes a Menu button that opens a
+full-height drawer, where the same menus drill down level by level.
+
+## What it is made of
+
+```
+GlobalNavigation                     the bar: logo, level 1 links, Donate and Search
+├── GlobalNavigationMegaMenu         one per level 1 link (Global Nav Mega Menu)
+│   └── GlobalNavigationColumn × 4   the nav-col1 … nav-col4 placeholders
+│       ├── PageLinkList             variant GlobalNavLinks, GlobalNavIconLinks or GlobalNavExtLinks
+│       └── Card
+└── GlobalNavigationUtility          below 1024px only: American Heart Sites, Learn CPR, Language
+```
+
+Page Link List and Card know nothing about the navigation. The column they sit in decides how
+they behave in the drawer: each slides in with its level, a Card turns landscape, and at level 3
+only the open list stays.
+
+The Utility Navigation bar itself (with the Domain Dropdown and the Language Switcher) is a
+separate component above this one. On mobile its items move into this drawer, so pass the same
+content to `GlobalNavigationUtility`.
+
+## Using it
+
+```tsx
+<GlobalNavigation
+  label="Main"
+  logo={{ href: '/', label: 'American Heart Association home' }}
+  labels={labelsFromDictionary}
+  currentPath={route.path}
+  topRight={<DonateAndSearch />}
+  utility={<GlobalNavigationUtility siteLinks={sites} secondaryLink={learnCpr} languages={languages} />}
+>
+  <GlobalNavigationMegaMenu
+    id="health"
+    menuLinkTitle="Explore Health Information"
+    menuCta={{ text: 'Explore Health Information', href: '/health-topics' }}
+  >
+    <GlobalNavigationColumn>
+      <PageLinkList variant="GlobalNavLinks" heading="Conditions" pageLinks={conditions} />
+    </GlobalNavigationColumn>
+    {/* up to four columns */}
+  </GlobalNavigationMegaMenu>
+</GlobalNavigation>
+```
+
+<ArgTypes of={GlobalNavigationStories} />
+
+### Labels
+
+Every label has an English default, so pass only what Sitecore supplies.
+
+| Label | Default | Comes from |
+|---|---|---|
+| `openMenu`, `closeMenu` | Open menu, Close menu | Accessibility Fields: the Menu button's name |
+| `backLabel` | Back | Accessibility Fields: the Back button's name. Keep the word Back in it, so voice users can say it |
+| `menuText`, `closeText`, `back` | Menu, Close, Back | Dictionary: the visible text |
+| `viewAll` | View All | Dictionary: the Global Nav Links "View All" link |
+| `language` | Language | Dictionary: the drawer's language level title |
+| `newTab` | opens in a new tab | Dictionary: read after a new-tab link, by screen readers only |
+
+### Global Nav Mega Menu
+
+| Prop | What it is |
+|---|---|
+| `id` | The item's id |
+| `menuLinkTitle` | Menu Link Title: the level 1 link's text |
+| `menuCta` | Menu CTA: the link along the bottom of the open menu, and the title link of its drawer level |
+| `isRightAligned` | Right-aligned: the smaller level 1 link at the end of the bar ("Are you a professional?") |
+| `children` | The four columns |
+
+## How it behaves
+
+**Desktop (1024px and up)**
+- The bar floats a small gap under the Utility Navigation, or from the top of the page when
+  there is none. An Emergency Banner above them pushes both down, and dismissing it moves them
+  back up.
+- It docks to the top once the page scrolls, and floats back only at the very top.
+- A level 1 link opens its mega menu on click. Clicking another switches menus; the red line
+  under the bar marks the open one. Moving the mouse away does not close it.
+- While a menu is open, the page behind is blurred, can't be scrolled and is out of the tab order.
+- Escape, the same link again, or a click on the page closes the menu.
+- On short screens the columns scroll and the bottom link stays pinned in view.
+
+**Mobile (below 1024px)**
+- Menu opens the drawer at level 1: the menus, then American Heart Sites, Learn CPR and Language.
+- A menu opens its level 2 (its lists and Cards); a list heading opens its level 3 (just its
+  links). Back at the top of each level goes up one.
+- Escape or Close closes the drawer.
+
+**Page Builder (`isEditing`)**
+- The bar sits in the page flow, with no overlay or focus trap, so every menu stays editable.
+  Menus still open on click.
+
+## Keyboard and screen readers
+
+| Action | Result |
+|---|---|
+| Tab | Moves through the bar, then into the open menu in reading order |
+| Enter or Space on a level 1 link | Opens or closes its menu; the link reports expanded or collapsed |
+| Escape | Closes the menu or drawer and puts focus back on what opened it |
+| Focus moving outside the navigation (Tab, Shift+Tab, or tabbing in from the address bar) | Closes the menu or drawer; focus stays where it landed |
+| Opening a drawer level | Focus moves to its Back button, which is read with the level's name |
+| Back | Goes up a level. Back at level 2 returns focus to the menu row that opened it |
+
+- The landmark is named by `label`, so it is told apart from the Utility Navigation.
+- A link to the current page (`currentPath`) is read as the current page.
+- A link that opens a new tab says so, using the `newTab` label.
+- The skip link (Atoms / Skip Link) jumps past the navigation to the main content. It stays usable while a menu is open; only the page behind is out of the tab order.
+
+## In Sitecore
+
+| Piece | Rendering | Placeholder |
+|---|---|---|
+| The bar | Global Navigation | in the Header partial design |
+| Each mega menu | Global Nav Mega Menu | `global-nav-menus-{id}` in Global Navigation |
+| Lists and Cards | Page Link List (Global Nav variants), Card | `nav-col1` … `nav-col4` in each mega menu |
+| Donate, Search | Button, Search | `nav-top-right-{id}` in Global Navigation |

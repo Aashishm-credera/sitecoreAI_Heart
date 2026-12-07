@@ -1,0 +1,41 @@
+﻿---
+ID: "da45b12d-e71e-40d1-87cc-794365912a9a"
+Parent: "ad7102d8-c87a-4fae-a3b8-d7f9543c9173"
+Template: "e4f9264a-bdae-4c58-bc7f-8f7c94c86122"
+Path: /sitecore/content/AHA/Heart/Data/Image Lists/Global Footer/Partner Logos/Sectigo Trust Seal
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "bc415dc3-7835-42d5-b735-e7d8f4f69e91"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0f59ecc9-9ff3-48cf-b574-584ece78b6c2"
+      Hint: Image Caption
+      Value: Secured by Sectigo
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T121142Z
+    - ID: "5f9c5308-666f-4eca-bb98-b1fb37362f72"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6f812b1f-ce23-4b41-8442-897c49f3fa77"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142012Z
+    - ID: "e34ad959-7db2-402c-b193-efbfb778baa0"
+      Hint: Image File
+      Value: |
+        <image mediaid="{251A105D-7220-49DD-B83D-C159A9F01397}" />

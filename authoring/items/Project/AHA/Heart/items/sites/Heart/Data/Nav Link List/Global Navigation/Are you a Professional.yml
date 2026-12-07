@@ -1,0 +1,37 @@
+﻿---
+ID: "44274900-d72b-48c5-b03a-72c5ee688b98"
+Parent: "35a7f5e0-b8f2-42bf-9d1c-2599bd752aa4"
+Template: "77d8194f-cfa3-4de0-bbe0-ac97c0b17592"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Navigation/Are you a Professional
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 500
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1afbcaa6-cce9-4a03-a51b-3f8b0c082d61"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "b6cded3a-50ae-4d37-892d-464816ce7bf7"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: "Are you a Professional?"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T120228Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "843ee308-0ee2-4ff3-beb5-2df379176630"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T120228Z

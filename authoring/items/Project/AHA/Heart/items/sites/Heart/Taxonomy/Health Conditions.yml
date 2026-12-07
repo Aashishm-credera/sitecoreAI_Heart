@@ -1,0 +1,23 @@
+﻿---
+ID: "e212368a-55fc-426e-a75a-b4fb46451ab6"
+Parent: "01e094a4-be4a-45cc-a112-7324674921f5"
+Template: "ec14ed70-9416-4a23-80e7-191247f36c73"
+Path: /sitecore/content/AHA/Heart/Taxonomy/Health Conditions
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261207T090857Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c92ec36a-95af-4200-ab6e-0056409d0dee"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261207T090857Z

@@ -1,0 +1,45 @@
+{
+  "regions": [
+    {
+      "name": "primary",
+      "resourceGroup": "aha-prd-aoecxzo",
+      "appServiceName": "aha-prd-aoecxzo-app-website",
+      "slotName": "s01"
+    },
+    {
+      "name": "secondary",
+      "resourceGroup": "aha-prd-boecxzo",
+      "appServiceName": "aha-prd-boecxzo-app-website",
+      "slotName": "s01"
+    }
+  ],
+  "healthcheckEndpoint": "/api/dataweavers/diagnostics/ready",
+  "nodeVersion": "24.16.0",
+  "keyVaultName": "aha-prd-kv-app",
+  "infrastructureResourceGroup": "aha-prd",
+  "targetSlot": "production",
+  "changeDetection": {
+    "actions": {
+      "deploy": ["headapps/nextjs-ta/**"]
+    }
+  },
+  "healthCheck": {
+    "preSwapPaths": [ "/" ],
+    "postSwapPaths": [ "/" ]
+  },
+  "cachePurge": {
+    "enabled": true,
+    "failOnError": false,
+    "zoneId": "4b9473404854ecb191760594e94ea309",
+    "apiToken": "Secret:CloudflarePurgeToken",
+    "tags": ["aha-prd-app-cfpurge"],
+    "urls": [],
+    "hostnames": [],
+    "prefixes": []
+  },
+  "wrapper": {
+    "variant": "variant-1",
+    "patchConfig": true,
+    "includeRedisPageCache": false
+  }
+}

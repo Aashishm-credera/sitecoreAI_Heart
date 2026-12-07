@@ -1,0 +1,42 @@
+﻿---
+ID: "7f0dbafe-ec86-42cd-b6ed-bf0872520c95"
+Parent: "fcbfc54b-9e3d-4bf6-8faf-4d84fc043528"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: /sitecore/content/AHA/Heart/Presentation/Page Designs/Default
+SharedFields:
+- ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
+  Hint: PartialDesigns
+  Value: "ab3f6ac2-faa0-47d4-9060-5cfcc4a84e04|{DADB8189-0284-40DA-9DBA-79572477E5AB}|3c6891f0-b207-4e98-99cc-cd3bc7b76043|4ce5ba41-b31c-470b-abfc-d2fa71757afa|fefcd0f2-254b-4858-a1ac-490f74ffdf07"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{42F8A232-F2EF-4F9D-87F2-FCEF2D153D07}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7bd96266-8007-4283-a431-d2daeb7cdbee"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260923T222533Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mehedi@dataweavers.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mehedi@dataweavers.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3d7e0b38-f392-417a-9bbc-cc895c6d944a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261112T084245Z

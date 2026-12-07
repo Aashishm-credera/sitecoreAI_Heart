@@ -1,0 +1,41 @@
+﻿---
+ID: "a9c8f717-f042-4a7a-a5a7-235a33dc9841"
+Parent: "d7915910-4e04-43c1-9f49-40f1f847f531"
+Template: "e4f9264a-bdae-4c58-bc7f-8f7c94c86122"
+Path: /sitecore/content/AHA/Heart/Data/Image Lists/Global Footer/Social Icons/LinkedIn
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b36ce1e7-7dd0-44dd-9016-10f96a6d1ece"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0f59ecc9-9ff3-48cf-b574-584ece78b6c2"
+      Hint: Image Caption
+      Value: LinkedIn
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T120611Z
+    - ID: "5f9c5308-666f-4eca-bb98-b1fb37362f72"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5f684142-1da0-43e4-ada7-daf5e03accdc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T141933Z
+    - ID: "e34ad959-7db2-402c-b193-efbfb778baa0"
+      Hint: Image File
+      Value: |
+        <image mediaid="{BE9F9A2D-915C-4290-92B7-A40A6BB48B34}" />

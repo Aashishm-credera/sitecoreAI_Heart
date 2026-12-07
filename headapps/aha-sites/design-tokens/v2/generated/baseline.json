@@ -1,0 +1,4473 @@
+[
+  {
+    "name": "--ahav2-color-white-solid",
+    "collection": "Primitives",
+    "path": "color/white/solid",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "#ffffff",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-white-alpha-76",
+    "collection": "Primitives",
+    "path": "color/white/alpha-76",
+    "type": "color",
+    "value": "rgb(255 255 255 / 0.76)",
+    "css": "rgb(255 255 255 / 0.76)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-white-alpha-10",
+    "collection": "Primitives",
+    "path": "color/white/alpha-10",
+    "type": "color",
+    "value": "rgb(255 255 255 / 0.1)",
+    "css": "rgb(255 255 255 / 0.1)",
+    "alias": null,
+    "description": "White at 10% opacity."
+  },
+  {
+    "name": "--ahav2-color-black-solid",
+    "collection": "Primitives",
+    "path": "color/black/solid",
+    "type": "color",
+    "value": "#000000",
+    "css": "#000000",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-black-alpha-18",
+    "collection": "Primitives",
+    "path": "color/black/alpha-18",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.18)",
+    "css": "rgb(0 0 0 / 0.18)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-black-alpha-10",
+    "collection": "Primitives",
+    "path": "color/black/alpha-10",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.1)",
+    "css": "rgb(0 0 0 / 0.1)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-black-alpha-7",
+    "collection": "Primitives",
+    "path": "color/black/alpha-7",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.07)",
+    "css": "rgb(0 0 0 / 0.07)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-50",
+    "collection": "Primitives",
+    "path": "color/neutral/50",
+    "type": "color",
+    "value": "#fdfdfc",
+    "css": "#fdfdfc",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-100",
+    "collection": "Primitives",
+    "path": "color/neutral/100",
+    "type": "color",
+    "value": "#fafafa",
+    "css": "#fafafa",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-150",
+    "collection": "Primitives",
+    "path": "color/neutral/150",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "#f5f5f4",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-200",
+    "collection": "Primitives",
+    "path": "color/neutral/200",
+    "type": "color",
+    "value": "#e9e8e7",
+    "css": "#e9e8e7",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-300",
+    "collection": "Primitives",
+    "path": "color/neutral/300",
+    "type": "color",
+    "value": "#dddcda",
+    "css": "#dddcda",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-400",
+    "collection": "Primitives",
+    "path": "color/neutral/400",
+    "type": "color",
+    "value": "#abaaa7",
+    "css": "#abaaa7",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-500",
+    "collection": "Primitives",
+    "path": "color/neutral/500",
+    "type": "color",
+    "value": "#797875",
+    "css": "#797875",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-600",
+    "collection": "Primitives",
+    "path": "color/neutral/600",
+    "type": "color",
+    "value": "#5b5a57",
+    "css": "#5b5a57",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-700",
+    "collection": "Primitives",
+    "path": "color/neutral/700",
+    "type": "color",
+    "value": "#3e3b37",
+    "css": "#3e3b37",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-neutral-900",
+    "collection": "Primitives",
+    "path": "color/neutral/900",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "#1d1b16",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-50",
+    "collection": "Primitives",
+    "path": "color/red/50",
+    "type": "color",
+    "value": "#fef3f2",
+    "css": "#fef3f2",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-100",
+    "collection": "Primitives",
+    "path": "color/red/100",
+    "type": "color",
+    "value": "#ffe0e0",
+    "css": "#ffe0e0",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-600",
+    "collection": "Primitives",
+    "path": "color/red/600",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "#cf222b",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-700",
+    "collection": "Primitives",
+    "path": "color/red/700",
+    "type": "color",
+    "value": "#b71b25",
+    "css": "#b71b25",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-800",
+    "collection": "Primitives",
+    "path": "color/red/800",
+    "type": "color",
+    "value": "#990000",
+    "css": "#990000",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-900",
+    "collection": "Primitives",
+    "path": "color/red/900",
+    "type": "color",
+    "value": "#4d0000",
+    "css": "#4d0000",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-700-alpha-80",
+    "collection": "Primitives",
+    "path": "color/red/700-alpha-80",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.8)",
+    "css": "rgb(183 27 37 / 0.8)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-red-700-alpha-30",
+    "collection": "Primitives",
+    "path": "color/red/700-alpha-30",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.3)",
+    "css": "rgb(183 27 37 / 0.3)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-yellow-50",
+    "collection": "Primitives",
+    "path": "color/yellow/50",
+    "type": "color",
+    "value": "#fffaeb",
+    "css": "#fffaeb",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-yellow-300",
+    "collection": "Primitives",
+    "path": "color/yellow/300",
+    "type": "color",
+    "value": "#ffc139",
+    "css": "#ffc139",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-blue-50",
+    "collection": "Primitives",
+    "path": "color/blue/50",
+    "type": "color",
+    "value": "#f0f9ff",
+    "css": "#f0f9ff",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-blue-600",
+    "collection": "Primitives",
+    "path": "color/blue/600",
+    "type": "color",
+    "value": "#096084",
+    "css": "#096084",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-blue-700",
+    "collection": "Primitives",
+    "path": "color/blue/700",
+    "type": "color",
+    "value": "#0b4a6f",
+    "css": "#0b4a6f",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-green-50",
+    "collection": "Primitives",
+    "path": "color/green/50",
+    "type": "color",
+    "value": "#ecfdf3",
+    "css": "#ecfdf3",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-green-500",
+    "collection": "Primitives",
+    "path": "color/green/500",
+    "type": "color",
+    "value": "#079455",
+    "css": "#079455",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-green-700",
+    "collection": "Primitives",
+    "path": "color/green/700",
+    "type": "color",
+    "value": "#074d31",
+    "css": "#074d31",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-purple-50",
+    "collection": "Primitives",
+    "path": "color/purple/50",
+    "type": "color",
+    "value": "#f4f3ff",
+    "css": "#f4f3ff",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-purple-700",
+    "collection": "Primitives",
+    "path": "color/purple/700",
+    "type": "color",
+    "value": "#3e1c96",
+    "css": "#3e1c96",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-purple-800",
+    "collection": "Primitives",
+    "path": "color/purple/800",
+    "type": "color",
+    "value": "#47346f",
+    "css": "#47346f",
+    "alias": null,
+    "description": "Dusky purple used in pictorial illustrations."
+  },
+  {
+    "name": "--ahav2-color-fuchsia-50",
+    "collection": "Primitives",
+    "path": "color/fuchsia/50",
+    "type": "color",
+    "value": "#fdf2fa",
+    "css": "#fdf2fa",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-fuchsia-600",
+    "collection": "Primitives",
+    "path": "color/fuchsia/600",
+    "type": "color",
+    "value": "#851651",
+    "css": "#851651",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-color-brown-700",
+    "collection": "Primitives",
+    "path": "color/brown/700",
+    "type": "color",
+    "value": "#7a271a",
+    "css": "#7a271a",
+    "alias": null
+  },
+  {
+    "name": "--font-ahav2-lub-dub",
+    "collection": "Primitives",
+    "path": "font/family/lub-dub",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-14",
+    "collection": "Primitives",
+    "path": "font/size/14",
+    "type": "number",
+    "value": "0.875rem",
+    "css": "0.875rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-16",
+    "collection": "Primitives",
+    "path": "font/size/16",
+    "type": "number",
+    "value": "1rem",
+    "css": "1rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-18",
+    "collection": "Primitives",
+    "path": "font/size/18",
+    "type": "number",
+    "value": "1.125rem",
+    "css": "1.125rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-20",
+    "collection": "Primitives",
+    "path": "font/size/20",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "1.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-24",
+    "collection": "Primitives",
+    "path": "font/size/24",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "1.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-28",
+    "collection": "Primitives",
+    "path": "font/size/28",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "1.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-32",
+    "collection": "Primitives",
+    "path": "font/size/32",
+    "type": "number",
+    "value": "2rem",
+    "css": "2rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-36",
+    "collection": "Primitives",
+    "path": "font/size/36",
+    "type": "number",
+    "value": "2.25rem",
+    "css": "2.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-44",
+    "collection": "Primitives",
+    "path": "font/size/44",
+    "type": "number",
+    "value": "2.75rem",
+    "css": "2.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-48",
+    "collection": "Primitives",
+    "path": "font/size/48",
+    "type": "number",
+    "value": "3rem",
+    "css": "3rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-56",
+    "collection": "Primitives",
+    "path": "font/size/56",
+    "type": "number",
+    "value": "3.5rem",
+    "css": "3.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-size-72",
+    "collection": "Primitives",
+    "path": "font/size/72",
+    "type": "number",
+    "value": "4.5rem",
+    "css": "4.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-line-height-100",
+    "collection": "Primitives",
+    "path": "font/line-height/100",
+    "type": "number",
+    "value": "1",
+    "css": "1",
+    "alias": null,
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-font-line-height-120",
+    "collection": "Primitives",
+    "path": "font/line-height/120",
+    "type": "number",
+    "value": "1.2",
+    "css": "1.2",
+    "alias": null,
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-font-line-height-130",
+    "collection": "Primitives",
+    "path": "font/line-height/130",
+    "type": "number",
+    "value": "1.3",
+    "css": "1.3",
+    "alias": null,
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-font-line-height-160",
+    "collection": "Primitives",
+    "path": "font/line-height/160",
+    "type": "number",
+    "value": "1.6",
+    "css": "1.6",
+    "alias": null,
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-font-weight-medium",
+    "collection": "Primitives",
+    "path": "font/weight/medium",
+    "type": "number",
+    "value": "500",
+    "css": "500",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-weight-bold",
+    "collection": "Primitives",
+    "path": "font/weight/bold",
+    "type": "number",
+    "value": "700",
+    "css": "700",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-style-normal",
+    "collection": "Primitives",
+    "path": "font/style/normal",
+    "type": "string",
+    "value": "normal",
+    "css": "normal",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-font-style-italic",
+    "collection": "Primitives",
+    "path": "font/style/italic",
+    "type": "string",
+    "value": "italic",
+    "css": "italic",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-0",
+    "collection": "Primitives",
+    "path": "scale/0",
+    "type": "number",
+    "value": "0",
+    "css": "0",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-1",
+    "collection": "Primitives",
+    "path": "scale/1",
+    "type": "number",
+    "value": "0.0625rem",
+    "css": "0.0625rem",
+    "alias": null,
+    "description": "Borders and strokes only. Do not use for spacing, padding or radius."
+  },
+  {
+    "name": "--ahav2-scale-2",
+    "collection": "Primitives",
+    "path": "scale/2",
+    "type": "number",
+    "value": "0.125rem",
+    "css": "0.125rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-4",
+    "collection": "Primitives",
+    "path": "scale/4",
+    "type": "number",
+    "value": "0.25rem",
+    "css": "0.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-8",
+    "collection": "Primitives",
+    "path": "scale/8",
+    "type": "number",
+    "value": "0.5rem",
+    "css": "0.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-12",
+    "collection": "Primitives",
+    "path": "scale/12",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "0.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-16",
+    "collection": "Primitives",
+    "path": "scale/16",
+    "type": "number",
+    "value": "1rem",
+    "css": "1rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-18",
+    "collection": "Primitives",
+    "path": "scale/18",
+    "type": "number",
+    "value": "1.125rem",
+    "css": "1.125rem",
+    "alias": null,
+    "description": "Focus ring outer radius only (button radius 12 + 4 inset + 2 ring). Not for spacing."
+  },
+  {
+    "name": "--ahav2-scale-20",
+    "collection": "Primitives",
+    "path": "scale/20",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "1.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-24",
+    "collection": "Primitives",
+    "path": "scale/24",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "1.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-28",
+    "collection": "Primitives",
+    "path": "scale/28",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "1.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-32",
+    "collection": "Primitives",
+    "path": "scale/32",
+    "type": "number",
+    "value": "2rem",
+    "css": "2rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-36",
+    "collection": "Primitives",
+    "path": "scale/36",
+    "type": "number",
+    "value": "2.25rem",
+    "css": "2.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-40",
+    "collection": "Primitives",
+    "path": "scale/40",
+    "type": "number",
+    "value": "2.5rem",
+    "css": "2.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-44",
+    "collection": "Primitives",
+    "path": "scale/44",
+    "type": "number",
+    "value": "2.75rem",
+    "css": "2.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-48",
+    "collection": "Primitives",
+    "path": "scale/48",
+    "type": "number",
+    "value": "3rem",
+    "css": "3rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-52",
+    "collection": "Primitives",
+    "path": "scale/52",
+    "type": "number",
+    "value": "3.25rem",
+    "css": "3.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-56",
+    "collection": "Primitives",
+    "path": "scale/56",
+    "type": "number",
+    "value": "3.5rem",
+    "css": "3.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-60",
+    "collection": "Primitives",
+    "path": "scale/60",
+    "type": "number",
+    "value": "3.75rem",
+    "css": "3.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-64",
+    "collection": "Primitives",
+    "path": "scale/64",
+    "type": "number",
+    "value": "4rem",
+    "css": "4rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-68",
+    "collection": "Primitives",
+    "path": "scale/68",
+    "type": "number",
+    "value": "4.25rem",
+    "css": "4.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-72",
+    "collection": "Primitives",
+    "path": "scale/72",
+    "type": "number",
+    "value": "4.5rem",
+    "css": "4.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-76",
+    "collection": "Primitives",
+    "path": "scale/76",
+    "type": "number",
+    "value": "4.75rem",
+    "css": "4.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-80",
+    "collection": "Primitives",
+    "path": "scale/80",
+    "type": "number",
+    "value": "5rem",
+    "css": "5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-84",
+    "collection": "Primitives",
+    "path": "scale/84",
+    "type": "number",
+    "value": "5.25rem",
+    "css": "5.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-88",
+    "collection": "Primitives",
+    "path": "scale/88",
+    "type": "number",
+    "value": "5.5rem",
+    "css": "5.5rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-92",
+    "collection": "Primitives",
+    "path": "scale/92",
+    "type": "number",
+    "value": "5.75rem",
+    "css": "5.75rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-96",
+    "collection": "Primitives",
+    "path": "scale/96",
+    "type": "number",
+    "value": "6rem",
+    "css": "6rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-100",
+    "collection": "Primitives",
+    "path": "scale/100",
+    "type": "number",
+    "value": "6.25rem",
+    "css": "6.25rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-112",
+    "collection": "Primitives",
+    "path": "scale/112",
+    "type": "number",
+    "value": "7rem",
+    "css": "7rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-128",
+    "collection": "Primitives",
+    "path": "scale/128",
+    "type": "number",
+    "value": "8rem",
+    "css": "8rem",
+    "alias": null
+  },
+  {
+    "name": "--ahav2-scale-9999",
+    "collection": "Primitives",
+    "path": "scale/9999",
+    "type": "number",
+    "value": "624.9375rem",
+    "css": "624.9375rem",
+    "alias": null,
+    "description": "Full rounding (pill / circle). Radius only."
+  },
+  {
+    "name": "--ahav2-scale-neg-8",
+    "collection": "Primitives",
+    "path": "scale/neg-8",
+    "type": "number",
+    "value": "-0.5rem",
+    "css": "-0.5rem",
+    "alias": null,
+    "description": "Negative 8px, for overlapping items."
+  },
+  {
+    "name": "--aspect-ahav2-16-9",
+    "collection": "Primitives",
+    "path": "ratio/16-9",
+    "type": "string",
+    "value": "16 / 9",
+    "css": "16 / 9",
+    "alias": null,
+    "description": "Aspect ratio, for reference only. Figma cannot apply this to frames; lock the aspect ratio manually. Value matches CSS aspect-ratio."
+  },
+  {
+    "name": "--aspect-ahav2-4-3",
+    "collection": "Primitives",
+    "path": "ratio/4-3",
+    "type": "string",
+    "value": "4 / 3",
+    "css": "4 / 3",
+    "alias": null,
+    "description": "Aspect ratio, for reference only. Figma cannot apply this to frames; lock the aspect ratio manually. Value matches CSS aspect-ratio."
+  },
+  {
+    "name": "--aspect-ahav2-1-1",
+    "collection": "Primitives",
+    "path": "ratio/1-1",
+    "type": "string",
+    "value": "1 / 1",
+    "css": "1 / 1",
+    "alias": null,
+    "description": "Aspect ratio, for reference only. Figma cannot apply this to frames; lock the aspect ratio manually. Value matches CSS aspect-ratio."
+  },
+  {
+    "name": "--aspect-ahav2-3-4",
+    "collection": "Primitives",
+    "path": "ratio/3-4",
+    "type": "string",
+    "value": "3 / 4",
+    "css": "3 / 4",
+    "alias": null,
+    "description": "Aspect ratio, for reference only. Figma cannot apply this to frames; lock the aspect ratio manually. Value matches CSS aspect-ratio."
+  },
+  {
+    "name": "--aspect-ahav2-9-16",
+    "collection": "Primitives",
+    "path": "ratio/9-16",
+    "type": "string",
+    "value": "9 / 16",
+    "css": "9 / 16",
+    "alias": null,
+    "description": "Aspect ratio, for reference only. Figma cannot apply this to frames; lock the aspect ratio manually. Value matches CSS aspect-ratio."
+  },
+  {
+    "name": "--color-ahav2-text-primary",
+    "collection": "Color",
+    "path": "text/primary",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--ahav2-color-neutral-900)",
+    "alias": "Primitives/color/neutral/900"
+  },
+  {
+    "name": "--color-ahav2-text-secondary",
+    "collection": "Color",
+    "path": "text/secondary",
+    "type": "color",
+    "value": "#5b5a57",
+    "css": "var(--ahav2-color-neutral-600)",
+    "alias": "Primitives/color/neutral/600"
+  },
+  {
+    "name": "--color-ahav2-text-inverse",
+    "collection": "Color",
+    "path": "text/inverse",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-text-disabled",
+    "collection": "Color",
+    "path": "text/disabled",
+    "type": "color",
+    "value": "#abaaa7",
+    "css": "var(--ahav2-color-neutral-400)",
+    "alias": "Primitives/color/neutral/400"
+  },
+  {
+    "name": "--color-ahav2-text-error",
+    "collection": "Color",
+    "path": "text/error",
+    "type": "color",
+    "value": "#b71b25",
+    "css": "var(--ahav2-color-red-700)",
+    "alias": "Primitives/color/red/700"
+  },
+  {
+    "name": "--color-ahav2-icon-primary",
+    "collection": "Color",
+    "path": "icon/primary",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--ahav2-color-neutral-900)",
+    "alias": "Primitives/color/neutral/900"
+  },
+  {
+    "name": "--color-ahav2-icon-inverse",
+    "collection": "Color",
+    "path": "icon/inverse",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-icon-disabled",
+    "collection": "Color",
+    "path": "icon/disabled",
+    "type": "color",
+    "value": "#abaaa7",
+    "css": "var(--ahav2-color-neutral-400)",
+    "alias": "Primitives/color/neutral/400"
+  },
+  {
+    "name": "--color-ahav2-icon-pictorial-red",
+    "collection": "Color",
+    "path": "icon/pictorial-red",
+    "type": "color",
+    "value": "#990000",
+    "css": "var(--ahav2-color-red-800)",
+    "alias": "Primitives/color/red/800",
+    "description": "Red fills and strokes in pictorial illustrations."
+  },
+  {
+    "name": "--color-ahav2-icon-pictorial-blue",
+    "collection": "Color",
+    "path": "icon/pictorial-blue",
+    "type": "color",
+    "value": "#096084",
+    "css": "var(--ahav2-color-blue-600)",
+    "alias": "Primitives/color/blue/600",
+    "description": "Blue fills and strokes in pictorial illustrations."
+  },
+  {
+    "name": "--color-ahav2-icon-pictorial-purple",
+    "collection": "Color",
+    "path": "icon/pictorial-purple",
+    "type": "color",
+    "value": "#47346f",
+    "css": "var(--ahav2-color-purple-800)",
+    "alias": "Primitives/color/purple/800",
+    "description": "Purple fills and strokes in pictorial illustrations."
+  },
+  {
+    "name": "--color-ahav2-icon-success",
+    "collection": "Color",
+    "path": "icon/success",
+    "type": "color",
+    "value": "#074d31",
+    "css": "var(--ahav2-color-green-700)",
+    "alias": "Primitives/color/green/700",
+    "description": "Success icons, e.g. the green check."
+  },
+  {
+    "name": "--color-ahav2-icon-error",
+    "collection": "Color",
+    "path": "icon/error",
+    "type": "color",
+    "value": "#b71b25",
+    "css": "var(--ahav2-color-red-700)",
+    "alias": "Primitives/color/red/700",
+    "description": "Success icons, e.g. the green check."
+  },
+  {
+    "name": "--color-ahav2-icon-subtle",
+    "collection": "Color",
+    "path": "icon/subtle",
+    "type": "color",
+    "value": "#abaaa7",
+    "css": "var(--ahav2-color-neutral-400)",
+    "alias": "Primitives/color/neutral/400",
+    "description": "Low-emphasis utility glyphs that are still enabled, e.g. the text area resize handle."
+  },
+  {
+    "name": "--color-ahav2-surface-brand-primary",
+    "collection": "Color",
+    "path": "surface/brand/primary",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "var(--ahav2-color-red-600)",
+    "alias": "Primitives/color/red/600"
+  },
+  {
+    "name": "--color-ahav2-surface-brand-primary-deep",
+    "collection": "Color",
+    "path": "surface/brand/primary-deep",
+    "type": "color",
+    "value": "#990000",
+    "css": "var(--ahav2-color-red-800)",
+    "alias": "Primitives/color/red/800"
+  },
+  {
+    "name": "--color-ahav2-surface-brand-secondary",
+    "collection": "Color",
+    "path": "surface/brand/secondary",
+    "type": "color",
+    "value": "#096084",
+    "css": "var(--ahav2-color-blue-600)",
+    "alias": "Primitives/color/blue/600"
+  },
+  {
+    "name": "--color-ahav2-surface-interactive-disabled",
+    "collection": "Color",
+    "path": "surface/interactive/disabled",
+    "type": "color",
+    "value": "#e9e8e7",
+    "css": "var(--ahav2-color-neutral-200)",
+    "alias": "Primitives/color/neutral/200"
+  },
+  {
+    "name": "--color-ahav2-surface-interactive-hover",
+    "collection": "Color",
+    "path": "surface/interactive/hover",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150"
+  },
+  {
+    "name": "--color-ahav2-surface-canvas-default",
+    "collection": "Color",
+    "path": "surface/canvas/default",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-surface-canvas-subtle",
+    "collection": "Color",
+    "path": "surface/canvas/subtle",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150"
+  },
+  {
+    "name": "--color-ahav2-surface-canvas-muted",
+    "collection": "Color",
+    "path": "surface/canvas/muted",
+    "type": "color",
+    "value": "#e9e8e7",
+    "css": "var(--ahav2-color-neutral-200)",
+    "alias": "Primitives/color/neutral/200"
+  },
+  {
+    "name": "--color-ahav2-surface-canvas-black",
+    "collection": "Color",
+    "path": "surface/canvas/black",
+    "type": "color",
+    "value": "#000000",
+    "css": "var(--ahav2-color-black-solid)",
+    "alias": "Primitives/color/black/solid"
+  },
+  {
+    "name": "--color-ahav2-surface-raised-default",
+    "collection": "Color",
+    "path": "surface/raised/default",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-surface-raised-subtle",
+    "collection": "Color",
+    "path": "surface/raised/subtle",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150"
+  },
+  {
+    "name": "--color-ahav2-surface-media-placeholder",
+    "collection": "Color",
+    "path": "surface/media/placeholder",
+    "type": "color",
+    "value": "#000000",
+    "css": "var(--ahav2-color-black-solid)",
+    "alias": "Primitives/color/black/solid",
+    "description": "Image/video placeholder fill shown before media loads."
+  },
+  {
+    "name": "--color-ahav2-surface-gradient-start",
+    "collection": "Color",
+    "path": "surface/gradient/start",
+    "type": "color",
+    "value": "#000000",
+    "css": "var(--ahav2-color-black-solid)",
+    "alias": "Primitives/color/black/solid"
+  },
+  {
+    "name": "--color-ahav2-surface-gradient-end",
+    "collection": "Color",
+    "path": "surface/gradient/end",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0)",
+    "css": "rgb(0 0 0 / 0)",
+    "alias": null
+  },
+  {
+    "name": "--color-ahav2-button-primary-color",
+    "collection": "Color",
+    "path": "button/primary/Color",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-button-primary-bg-hover-end",
+    "collection": "Color",
+    "path": "button/primary/bg/hover-end",
+    "type": "color",
+    "value": "#ffc139",
+    "css": "var(--ahav2-color-yellow-300)",
+    "alias": "Primitives/color/yellow/300"
+  },
+  {
+    "name": "--color-ahav2-button-primary-bg-default",
+    "collection": "Color",
+    "path": "button/primary/bg/default",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "var(--ahav2-color-red-600)",
+    "alias": "Primitives/color/red/600"
+  },
+  {
+    "name": "--color-ahav2-button-primary-bg-hover-start",
+    "collection": "Color",
+    "path": "button/primary/bg/hover-start",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "var(--ahav2-color-red-600)",
+    "alias": "Primitives/color/red/600",
+    "description": "Primary button hover/focus gradient, first stop."
+  },
+  {
+    "name": "--color-ahav2-button-primary-shadow-strong",
+    "collection": "Color",
+    "path": "button/primary/shadow/strong",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.8)",
+    "css": "var(--ahav2-color-red-700-alpha-80)",
+    "alias": "Primitives/color/red/700-alpha-80"
+  },
+  {
+    "name": "--color-ahav2-button-primary-shadow-soft",
+    "collection": "Color",
+    "path": "button/primary/shadow/soft",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.3)",
+    "css": "var(--ahav2-color-red-700-alpha-30)",
+    "alias": "Primitives/color/red/700-alpha-30"
+  },
+  {
+    "name": "--color-ahav2-button-primary-text-default",
+    "collection": "Color",
+    "path": "button/primary/text/default",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--color-ahav2-text-inverse)",
+    "alias": "Color/text/inverse",
+    "description": "Primary button label."
+  },
+  {
+    "name": "--color-ahav2-button-secondary-bg-default-start",
+    "collection": "Color",
+    "path": "button/secondary/bg/default-start",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-button-secondary-bg-default-end",
+    "collection": "Color",
+    "path": "button/secondary/bg/default-end",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150"
+  },
+  {
+    "name": "--color-ahav2-button-secondary-bg-hover",
+    "collection": "Color",
+    "path": "button/secondary/bg/hover",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "var(--ahav2-color-red-600)",
+    "alias": "Primitives/color/red/600",
+    "description": "Secondary button fill on hover and focus."
+  },
+  {
+    "name": "--color-ahav2-button-secondary-shadow-dark",
+    "collection": "Color",
+    "path": "button/secondary/shadow/dark",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.18)",
+    "css": "var(--ahav2-color-black-alpha-18)",
+    "alias": "Primitives/color/black/alpha-18"
+  },
+  {
+    "name": "--color-ahav2-button-secondary-shadow-highlight",
+    "collection": "Color",
+    "path": "button/secondary/shadow/highlight",
+    "type": "color",
+    "value": "rgb(255 255 255 / 0.76)",
+    "css": "var(--ahav2-color-white-alpha-76)",
+    "alias": "Primitives/color/white/alpha-76"
+  },
+  {
+    "name": "--color-ahav2-button-secondary-shadow-hover-strong",
+    "collection": "Color",
+    "path": "button/secondary/shadow/hover-strong",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.8)",
+    "css": "var(--ahav2-color-red-700-alpha-80)",
+    "alias": "Primitives/color/red/700-alpha-80",
+    "description": "Secondary button inner shadow on hover and focus (strong)."
+  },
+  {
+    "name": "--color-ahav2-button-secondary-shadow-hover-soft",
+    "collection": "Color",
+    "path": "button/secondary/shadow/hover-soft",
+    "type": "color",
+    "value": "rgb(183 27 37 / 0.3)",
+    "css": "var(--ahav2-color-red-700-alpha-30)",
+    "alias": "Primitives/color/red/700-alpha-30",
+    "description": "Secondary button inner shadow on hover and focus (soft)."
+  },
+  {
+    "name": "--color-ahav2-button-secondary-text-default",
+    "collection": "Color",
+    "path": "button/secondary/text/default",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--color-ahav2-text-primary)",
+    "alias": "Color/text/primary",
+    "description": "Secondary button label."
+  },
+  {
+    "name": "--color-ahav2-button-secondary-text-hover",
+    "collection": "Color",
+    "path": "button/secondary/text/hover",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--color-ahav2-text-inverse)",
+    "alias": "Color/text/inverse",
+    "description": "Secondary button label on hover and focus (red fill)."
+  },
+  {
+    "name": "--color-ahav2-button-focus-ring",
+    "collection": "Color",
+    "path": "button/focus/ring",
+    "type": "color",
+    "value": "#cf222b",
+    "css": "var(--ahav2-color-red-600)",
+    "alias": "Primitives/color/red/600",
+    "description": "Outer focus ring (red) on any focusable element. Drawn as a stroke or a shadow."
+  },
+  {
+    "name": "--color-ahav2-button-focus-ring-inner",
+    "collection": "Color",
+    "path": "button/focus/ring-inner",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid",
+    "description": "Inner focus ring (white) between the element and the red outer ring."
+  },
+  {
+    "name": "--color-ahav2-button-focus-ring-gap",
+    "collection": "Color",
+    "path": "button/focus/ring-gap",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid",
+    "description": "Fill behind a focused element, showing as a white gap between the element and its focus ring."
+  },
+  {
+    "name": "--color-ahav2-button-tertiary-text-default",
+    "collection": "Color",
+    "path": "button/tertiary/text/default",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--color-ahav2-text-primary)",
+    "alias": "Color/text/primary",
+    "description": "Tertiary button label, all enabled states."
+  },
+  {
+    "name": "--color-ahav2-button-tertiary-bg-hover",
+    "collection": "Color",
+    "path": "button/tertiary/bg/hover",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--color-ahav2-surface-interactive-hover)",
+    "alias": "Color/surface/interactive/hover",
+    "description": "Tertiary button background on hover and focus."
+  },
+  {
+    "name": "--color-ahav2-button-link-text",
+    "collection": "Color",
+    "path": "button/link/text",
+    "type": "color",
+    "value": "#b71b25",
+    "css": "var(--ahav2-color-red-700)",
+    "alias": "Primitives/color/red/700"
+  },
+  {
+    "name": "--color-ahav2-button-inverted-text-default",
+    "collection": "Color",
+    "path": "button/inverted/text/default",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--color-ahav2-text-inverse)",
+    "alias": "Color/text/inverse",
+    "description": "Inverted button label, rest state."
+  },
+  {
+    "name": "--color-ahav2-button-inverted-text-hover",
+    "collection": "Color",
+    "path": "button/inverted/text/hover",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--color-ahav2-text-primary)",
+    "alias": "Color/text/primary",
+    "description": "Inverted button label on hover and focus."
+  },
+  {
+    "name": "--color-ahav2-button-inverted-bg-hover",
+    "collection": "Color",
+    "path": "button/inverted/bg/hover",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--color-ahav2-surface-interactive-hover)",
+    "alias": "Color/surface/interactive/hover",
+    "description": "Inverted button background on hover and focus."
+  },
+  {
+    "name": "--color-ahav2-button-play-bg-white",
+    "collection": "Color",
+    "path": "button/play/bg/white",
+    "type": "color",
+    "value": "rgb(255 255 255 / 0.1)",
+    "css": "var(--ahav2-color-white-alpha-10)",
+    "alias": "Primitives/color/white/alpha-10",
+    "description": "Play button background, White colorway (for dark media)."
+  },
+  {
+    "name": "--color-ahav2-spinner-line-on-light",
+    "collection": "Color",
+    "path": "spinner/line-on-light",
+    "type": "color",
+    "value": "#797875",
+    "css": "var(--ahav2-color-neutral-500)",
+    "alias": "Primitives/color/neutral/500"
+  },
+  {
+    "name": "--color-ahav2-spinner-track-on-light",
+    "collection": "Color",
+    "path": "spinner/track-on-light",
+    "type": "color",
+    "value": "#797875",
+    "css": "var(--ahav2-color-neutral-500)",
+    "alias": "Primitives/color/neutral/500"
+  },
+  {
+    "name": "--color-ahav2-spinner-line-on-dark",
+    "collection": "Color",
+    "path": "spinner/line-on-dark",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid"
+  },
+  {
+    "name": "--color-ahav2-spinner-track-on-brand",
+    "collection": "Color",
+    "path": "spinner/track-on-brand",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150"
+  },
+  {
+    "name": "--color-ahav2-spinner-track-on-dark",
+    "collection": "Color",
+    "path": "spinner/track-on-dark",
+    "type": "color",
+    "value": "#dddcda",
+    "css": "var(--ahav2-color-neutral-300)",
+    "alias": "Primitives/color/neutral/300"
+  },
+  {
+    "name": "--color-ahav2-border-inverse",
+    "collection": "Color",
+    "path": "border/inverse",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--ahav2-color-white-solid)",
+    "alias": "Primitives/color/white/solid",
+    "description": "White border for elements on dark, colored or image backgrounds (e.g. Donation Banner avatar ring, Transparent - White Label)."
+  },
+  {
+    "name": "--color-ahav2-border-subtle",
+    "collection": "Color",
+    "path": "border/subtle",
+    "type": "color",
+    "value": "#dddcda",
+    "css": "var(--ahav2-color-neutral-300)",
+    "alias": "Primitives/color/neutral/300"
+  },
+  {
+    "name": "--color-ahav2-border-strong",
+    "collection": "Color",
+    "path": "border/strong",
+    "type": "color",
+    "value": "#797875",
+    "css": "var(--ahav2-color-neutral-500)",
+    "alias": "Primitives/color/neutral/500"
+  },
+  {
+    "name": "--color-ahav2-border-disabled",
+    "collection": "Color",
+    "path": "border/disabled",
+    "type": "color",
+    "value": "#abaaa7",
+    "css": "var(--ahav2-color-neutral-400)",
+    "alias": "Primitives/color/neutral/400"
+  },
+  {
+    "name": "--color-ahav2-border-error",
+    "collection": "Color",
+    "path": "border/error",
+    "type": "color",
+    "value": "#b71b25",
+    "css": "var(--ahav2-color-red-700)",
+    "alias": "Primitives/color/red/700"
+  },
+  {
+    "name": "--color-ahav2-card-bg-gradient-start",
+    "collection": "Color",
+    "path": "card/bg/gradient-start",
+    "type": "color",
+    "value": "#fdfdfc",
+    "css": "var(--ahav2-color-neutral-50)",
+    "alias": "Primitives/color/neutral/50"
+  },
+  {
+    "name": "--color-ahav2-card-bg-gradient-end",
+    "collection": "Color",
+    "path": "card/bg/gradient-end",
+    "type": "color",
+    "value": "#fafafa",
+    "css": "var(--ahav2-color-neutral-100)",
+    "alias": "Primitives/color/neutral/100"
+  },
+  {
+    "name": "--color-ahav2-label-bg-white",
+    "collection": "Color",
+    "path": "label/bg/white",
+    "type": "color",
+    "value": "#fdfdfc",
+    "css": "var(--ahav2-color-neutral-50)",
+    "alias": "Primitives/color/neutral/50",
+    "description": "White label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-red",
+    "collection": "Color",
+    "path": "label/bg/red",
+    "type": "color",
+    "value": "#ffe0e0",
+    "css": "var(--ahav2-color-red-100)",
+    "alias": "Primitives/color/red/100",
+    "description": "Red label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-yellow",
+    "collection": "Color",
+    "path": "label/bg/yellow",
+    "type": "color",
+    "value": "#fffaeb",
+    "css": "var(--ahav2-color-yellow-50)",
+    "alias": "Primitives/color/yellow/50",
+    "description": "Yellow label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-green",
+    "collection": "Color",
+    "path": "label/bg/green",
+    "type": "color",
+    "value": "#ecfdf3",
+    "css": "var(--ahav2-color-green-50)",
+    "alias": "Primitives/color/green/50",
+    "description": "Green label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-blue",
+    "collection": "Color",
+    "path": "label/bg/blue",
+    "type": "color",
+    "value": "#f0f9ff",
+    "css": "var(--ahav2-color-blue-50)",
+    "alias": "Primitives/color/blue/50",
+    "description": "Blue label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-purple",
+    "collection": "Color",
+    "path": "label/bg/purple",
+    "type": "color",
+    "value": "#f4f3ff",
+    "css": "var(--ahav2-color-purple-50)",
+    "alias": "Primitives/color/purple/50",
+    "description": "Purple label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-fuchsia",
+    "collection": "Color",
+    "path": "label/bg/fuchsia",
+    "type": "color",
+    "value": "#fdf2fa",
+    "css": "var(--ahav2-color-fuchsia-50)",
+    "alias": "Primitives/color/fuchsia/50",
+    "description": "Fuchsia label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-orange",
+    "collection": "Color",
+    "path": "label/bg/orange",
+    "type": "color",
+    "value": "#fef3f2",
+    "css": "var(--ahav2-color-red-50)",
+    "alias": "Primitives/color/red/50",
+    "description": "Orange label background."
+  },
+  {
+    "name": "--color-ahav2-label-bg-grey",
+    "collection": "Color",
+    "path": "label/bg/grey",
+    "type": "color",
+    "value": "#f5f5f4",
+    "css": "var(--ahav2-color-neutral-150)",
+    "alias": "Primitives/color/neutral/150",
+    "description": "Grey label background."
+  },
+  {
+    "name": "--color-ahav2-label-text-red",
+    "collection": "Color",
+    "path": "label/text/red",
+    "type": "color",
+    "value": "#4d0000",
+    "css": "var(--ahav2-color-red-900)",
+    "alias": "Primitives/color/red/900",
+    "description": "Red label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-yellow",
+    "collection": "Color",
+    "path": "label/text/yellow",
+    "type": "color",
+    "value": "#7a271a",
+    "css": "var(--ahav2-color-brown-700)",
+    "alias": "Primitives/color/brown/700",
+    "description": "Yellow label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-green",
+    "collection": "Color",
+    "path": "label/text/green",
+    "type": "color",
+    "value": "#074d31",
+    "css": "var(--ahav2-color-green-700)",
+    "alias": "Primitives/color/green/700",
+    "description": "Green label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-blue",
+    "collection": "Color",
+    "path": "label/text/blue",
+    "type": "color",
+    "value": "#0b4a6f",
+    "css": "var(--ahav2-color-blue-700)",
+    "alias": "Primitives/color/blue/700",
+    "description": "Blue label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-purple",
+    "collection": "Color",
+    "path": "label/text/purple",
+    "type": "color",
+    "value": "#3e1c96",
+    "css": "var(--ahav2-color-purple-700)",
+    "alias": "Primitives/color/purple/700",
+    "description": "Purple label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-fuchsia",
+    "collection": "Color",
+    "path": "label/text/fuchsia",
+    "type": "color",
+    "value": "#851651",
+    "css": "var(--ahav2-color-fuchsia-600)",
+    "alias": "Primitives/color/fuchsia/600",
+    "description": "Fuchsia label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-orange",
+    "collection": "Color",
+    "path": "label/text/orange",
+    "type": "color",
+    "value": "#7a271a",
+    "css": "var(--ahav2-color-brown-700)",
+    "alias": "Primitives/color/brown/700",
+    "description": "Orange label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-grey",
+    "collection": "Color",
+    "path": "label/text/grey",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--color-ahav2-text-primary)",
+    "alias": "Color/text/primary",
+    "description": "Grey label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-white",
+    "collection": "Color",
+    "path": "label/text/white",
+    "type": "color",
+    "value": "#1d1b16",
+    "css": "var(--color-ahav2-text-primary)",
+    "alias": "Color/text/primary",
+    "description": "White label text."
+  },
+  {
+    "name": "--color-ahav2-label-text-transparent-white",
+    "collection": "Color",
+    "path": "label/text/transparent-white",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--color-ahav2-text-inverse)",
+    "alias": "Color/text/inverse",
+    "description": "Transparent - White label text."
+  },
+  {
+    "name": "--color-ahav2-label-border-subtle",
+    "collection": "Color",
+    "path": "label/border/subtle",
+    "type": "color",
+    "value": "#dddcda",
+    "css": "var(--color-ahav2-border-subtle)",
+    "alias": "Color/border/subtle",
+    "description": "White label border."
+  },
+  {
+    "name": "--color-ahav2-label-border-inverse",
+    "collection": "Color",
+    "path": "label/border/inverse",
+    "type": "color",
+    "value": "#ffffff",
+    "css": "var(--color-ahav2-border-inverse)",
+    "alias": "Color/border/inverse",
+    "description": "Transparent - White label border, for use on dark backgrounds."
+  },
+  {
+    "name": "--color-ahav2-shadow-drop",
+    "collection": "Color",
+    "path": "shadow/drop",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.1)",
+    "css": "var(--ahav2-color-black-alpha-10)",
+    "alias": "Primitives/color/black/alpha-10"
+  },
+  {
+    "name": "--color-ahav2-shadow-inner",
+    "collection": "Color",
+    "path": "shadow/inner",
+    "type": "color",
+    "value": "rgb(0 0 0 / 0.07)",
+    "css": "var(--ahav2-color-black-alpha-7)",
+    "alias": "Primitives/color/black/alpha-7"
+  },
+  {
+    "name": "--color-ahav2-field-bg-default",
+    "collection": "Color",
+    "path": "field/bg/default",
+    "type": "color",
+    "value": "#fdfdfc",
+    "css": "var(--ahav2-color-neutral-50)",
+    "alias": "Primitives/color/neutral/50",
+    "description": "Background of form field inputs (input field, text area, signature pad)."
+  },
+  {
+    "name": "--radius-ahav2-xs",
+    "collection": "Shape",
+    "path": "radius/xs",
+    "type": "number",
+    "value": "0.25rem",
+    "css": "var(--ahav2-scale-4)",
+    "alias": "Primitives/scale/4"
+  },
+  {
+    "name": "--radius-ahav2-sm",
+    "collection": "Shape",
+    "path": "radius/sm",
+    "type": "number",
+    "value": "0.5rem",
+    "css": "var(--ahav2-scale-8)",
+    "alias": "Primitives/scale/8"
+  },
+  {
+    "name": "--radius-ahav2-md",
+    "collection": "Shape",
+    "path": "radius/md",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "var(--ahav2-scale-12)",
+    "alias": "Primitives/scale/12"
+  },
+  {
+    "name": "--radius-ahav2-lg",
+    "collection": "Shape",
+    "path": "radius/lg",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "alias": "Primitives/scale/16"
+  },
+  {
+    "name": "--radius-ahav2-xl",
+    "collection": "Shape",
+    "path": "radius/xl",
+    "type": "number",
+    "value": "2rem",
+    "css": "var(--ahav2-scale-32)",
+    "alias": "Primitives/scale/32"
+  },
+  {
+    "name": "--radius-ahav2-full",
+    "collection": "Shape",
+    "path": "radius/full",
+    "type": "number",
+    "value": "624.9375rem",
+    "css": "var(--ahav2-scale-9999)",
+    "alias": "Primitives/scale/9999"
+  },
+  {
+    "name": "--radius-ahav2-focus-ring",
+    "collection": "Shape",
+    "path": "radius/focus-ring",
+    "type": "number",
+    "value": "1.125rem",
+    "css": "var(--ahav2-scale-18)",
+    "alias": "Primitives/scale/18",
+    "description": "Outer corner of the focus ring, so the ring stays concentric with the button and keeps its gap."
+  },
+  {
+    "name": "--ahav2-stroke-sm",
+    "collection": "Shape",
+    "path": "stroke/sm",
+    "type": "number",
+    "value": "1px",
+    "css": "1px",
+    "alias": "Primitives/scale/1"
+  },
+  {
+    "name": "--ahav2-stroke-md",
+    "collection": "Shape",
+    "path": "stroke/md",
+    "type": "number",
+    "value": "2px",
+    "css": "2px",
+    "alias": "Primitives/scale/2"
+  },
+  {
+    "name": "--ahav2-stroke-lg",
+    "collection": "Shape",
+    "path": "stroke/lg",
+    "type": "number",
+    "value": "4px",
+    "css": "4px",
+    "alias": "Primitives/scale/4"
+  },
+  {
+    "name": "--ahav2-border-default",
+    "collection": "Shape",
+    "path": "border/default",
+    "type": "number",
+    "value": "1px",
+    "css": "1px",
+    "alias": "Primitives/scale/1"
+  },
+  {
+    "name": "--spacing-ahav2-none",
+    "collection": "Spacing",
+    "path": "space/none",
+    "type": "number",
+    "value": "0",
+    "css": "var(--ahav2-scale-0)",
+    "values": {
+      "sm": "0",
+      "md": "0",
+      "lg": "0",
+      "xl": "0"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-0)",
+      "md": "var(--ahav2-scale-0)",
+      "lg": "var(--ahav2-scale-0)",
+      "xl": "var(--ahav2-scale-0)"
+    },
+    "alias": "Primitives/scale/0",
+    "description": "0px. No spacing."
+  },
+  {
+    "name": "--spacing-ahav2-stack-3xs",
+    "collection": "Spacing",
+    "path": "space/stack/3xs",
+    "type": "number",
+    "value": "0.125rem",
+    "css": "var(--ahav2-scale-2)",
+    "values": {
+      "sm": "0.125rem",
+      "md": "0.125rem",
+      "lg": "0.125rem",
+      "xl": "0.125rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-2)",
+      "md": "var(--ahav2-scale-2)",
+      "lg": "var(--ahav2-scale-2)",
+      "xl": "var(--ahav2-scale-2)"
+    },
+    "alias": "Primitives/scale/2",
+    "description": "2px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-2xs",
+    "collection": "Spacing",
+    "path": "space/stack/2xs",
+    "type": "number",
+    "value": "0.25rem",
+    "css": "var(--ahav2-scale-4)",
+    "values": {
+      "sm": "0.25rem",
+      "md": "0.25rem",
+      "lg": "0.25rem",
+      "xl": "0.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-4)",
+      "md": "var(--ahav2-scale-4)",
+      "lg": "var(--ahav2-scale-4)",
+      "xl": "var(--ahav2-scale-4)"
+    },
+    "alias": "Primitives/scale/4",
+    "description": "4px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-xs",
+    "collection": "Spacing",
+    "path": "space/stack/xs",
+    "type": "number",
+    "value": "0.5rem",
+    "css": "var(--ahav2-scale-8)",
+    "values": {
+      "sm": "0.5rem",
+      "md": "0.5rem",
+      "lg": "0.5rem",
+      "xl": "0.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-8)",
+      "md": "var(--ahav2-scale-8)",
+      "lg": "var(--ahav2-scale-8)",
+      "xl": "var(--ahav2-scale-8)"
+    },
+    "alias": "Primitives/scale/8",
+    "description": "8px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-sm",
+    "collection": "Spacing",
+    "path": "space/stack/sm",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "var(--ahav2-scale-12)",
+    "values": {
+      "sm": "0.75rem",
+      "md": "0.75rem",
+      "lg": "0.75rem",
+      "xl": "0.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-12)",
+      "md": "var(--ahav2-scale-12)",
+      "lg": "var(--ahav2-scale-12)",
+      "xl": "var(--ahav2-scale-12)"
+    },
+    "alias": "Primitives/scale/12",
+    "description": "12px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-md",
+    "collection": "Spacing",
+    "path": "space/stack/md",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-16)",
+      "lg": "var(--ahav2-scale-16)",
+      "xl": "var(--ahav2-scale-16)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "16px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-lg",
+    "collection": "Spacing",
+    "path": "space/stack/lg",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "var(--ahav2-scale-20)",
+    "values": {
+      "sm": "1.25rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-20)",
+      "md": "var(--ahav2-scale-20)",
+      "lg": "var(--ahav2-scale-20)",
+      "xl": "var(--ahav2-scale-20)"
+    },
+    "alias": "Primitives/scale/20",
+    "description": "20px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-xl",
+    "collection": "Spacing",
+    "path": "space/stack/xl",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "var(--ahav2-scale-24)",
+    "values": {
+      "sm": "1.5rem",
+      "md": "1.5rem",
+      "lg": "1.5rem",
+      "xl": "1.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-24)",
+      "md": "var(--ahav2-scale-24)",
+      "lg": "var(--ahav2-scale-24)",
+      "xl": "var(--ahav2-scale-24)"
+    },
+    "alias": "Primitives/scale/24",
+    "description": "24px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-2xl",
+    "collection": "Spacing",
+    "path": "space/stack/2xl",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "var(--ahav2-scale-28)",
+    "values": {
+      "sm": "1.75rem",
+      "md": "1.75rem",
+      "lg": "1.75rem",
+      "xl": "1.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-28)",
+      "md": "var(--ahav2-scale-28)",
+      "lg": "var(--ahav2-scale-28)",
+      "xl": "var(--ahav2-scale-28)"
+    },
+    "alias": "Primitives/scale/28",
+    "description": "28px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-3xl",
+    "collection": "Spacing",
+    "path": "space/stack/3xl",
+    "type": "number",
+    "value": "2rem",
+    "css": "var(--ahav2-scale-32)",
+    "values": {
+      "sm": "2rem",
+      "md": "2rem",
+      "lg": "2rem",
+      "xl": "2rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-32)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-32)",
+      "xl": "var(--ahav2-scale-32)"
+    },
+    "alias": "Primitives/scale/32",
+    "description": "32px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-stack-4xl",
+    "collection": "Spacing",
+    "path": "space/stack/4xl",
+    "type": "number",
+    "value": "3rem",
+    "css": "var(--ahav2-scale-48)",
+    "values": {
+      "sm": "3rem",
+      "md": "3rem",
+      "lg": "3rem",
+      "xl": "3rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-48)",
+      "md": "var(--ahav2-scale-48)",
+      "lg": "var(--ahav2-scale-48)",
+      "xl": "var(--ahav2-scale-48)"
+    },
+    "alias": "Primitives/scale/48",
+    "description": "48px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-3xs",
+    "collection": "Spacing",
+    "path": "space/inline/3xs",
+    "type": "number",
+    "value": "0.125rem",
+    "css": "var(--ahav2-scale-2)",
+    "values": {
+      "sm": "0.125rem",
+      "md": "0.125rem",
+      "lg": "0.125rem",
+      "xl": "0.125rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-2)",
+      "md": "var(--ahav2-scale-2)",
+      "lg": "var(--ahav2-scale-2)",
+      "xl": "var(--ahav2-scale-2)"
+    },
+    "alias": "Primitives/scale/2",
+    "description": "2px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-2xs",
+    "collection": "Spacing",
+    "path": "space/inline/2xs",
+    "type": "number",
+    "value": "0.25rem",
+    "css": "var(--ahav2-scale-4)",
+    "values": {
+      "sm": "0.25rem",
+      "md": "0.25rem",
+      "lg": "0.25rem",
+      "xl": "0.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-4)",
+      "md": "var(--ahav2-scale-4)",
+      "lg": "var(--ahav2-scale-4)",
+      "xl": "var(--ahav2-scale-4)"
+    },
+    "alias": "Primitives/scale/4",
+    "description": "4px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-xs",
+    "collection": "Spacing",
+    "path": "space/inline/xs",
+    "type": "number",
+    "value": "0.5rem",
+    "css": "var(--ahav2-scale-8)",
+    "values": {
+      "sm": "0.5rem",
+      "md": "0.5rem",
+      "lg": "0.5rem",
+      "xl": "0.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-8)",
+      "md": "var(--ahav2-scale-8)",
+      "lg": "var(--ahav2-scale-8)",
+      "xl": "var(--ahav2-scale-8)"
+    },
+    "alias": "Primitives/scale/8",
+    "description": "8px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-sm",
+    "collection": "Spacing",
+    "path": "space/inline/sm",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "var(--ahav2-scale-12)",
+    "values": {
+      "sm": "0.75rem",
+      "md": "0.75rem",
+      "lg": "0.75rem",
+      "xl": "0.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-12)",
+      "md": "var(--ahav2-scale-12)",
+      "lg": "var(--ahav2-scale-12)",
+      "xl": "var(--ahav2-scale-12)"
+    },
+    "alias": "Primitives/scale/12",
+    "description": "12px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-md",
+    "collection": "Spacing",
+    "path": "space/inline/md",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-16)",
+      "lg": "var(--ahav2-scale-16)",
+      "xl": "var(--ahav2-scale-16)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "16px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-lg",
+    "collection": "Spacing",
+    "path": "space/inline/lg",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "var(--ahav2-scale-20)",
+    "values": {
+      "sm": "1.25rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-20)",
+      "md": "var(--ahav2-scale-20)",
+      "lg": "var(--ahav2-scale-20)",
+      "xl": "var(--ahav2-scale-20)"
+    },
+    "alias": "Primitives/scale/20",
+    "description": "20px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-xl",
+    "collection": "Spacing",
+    "path": "space/inline/xl",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "var(--ahav2-scale-24)",
+    "values": {
+      "sm": "1.5rem",
+      "md": "1.5rem",
+      "lg": "1.5rem",
+      "xl": "1.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-24)",
+      "md": "var(--ahav2-scale-24)",
+      "lg": "var(--ahav2-scale-24)",
+      "xl": "var(--ahav2-scale-24)"
+    },
+    "alias": "Primitives/scale/24",
+    "description": "24px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-2xl",
+    "collection": "Spacing",
+    "path": "space/inline/2xl",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "var(--ahav2-scale-28)",
+    "values": {
+      "sm": "1.75rem",
+      "md": "1.75rem",
+      "lg": "1.75rem",
+      "xl": "1.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-28)",
+      "md": "var(--ahav2-scale-28)",
+      "lg": "var(--ahav2-scale-28)",
+      "xl": "var(--ahav2-scale-28)"
+    },
+    "alias": "Primitives/scale/28",
+    "description": "28px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-3xl",
+    "collection": "Spacing",
+    "path": "space/inline/3xl",
+    "type": "number",
+    "value": "2rem",
+    "css": "var(--ahav2-scale-32)",
+    "values": {
+      "sm": "2rem",
+      "md": "2rem",
+      "lg": "2rem",
+      "xl": "2rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-32)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-32)",
+      "xl": "var(--ahav2-scale-32)"
+    },
+    "alias": "Primitives/scale/32",
+    "description": "32px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-4xl",
+    "collection": "Spacing",
+    "path": "space/inline/4xl",
+    "type": "number",
+    "value": "3rem",
+    "css": "var(--ahav2-scale-48)",
+    "values": {
+      "sm": "3rem",
+      "md": "3rem",
+      "lg": "3rem",
+      "xl": "3rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-48)",
+      "md": "var(--ahav2-scale-48)",
+      "lg": "var(--ahav2-scale-48)",
+      "xl": "var(--ahav2-scale-48)"
+    },
+    "alias": "Primitives/scale/48",
+    "description": "48px at every breakpoint. Gap between items side by side (horizontal auto-layout)."
+  },
+  {
+    "name": "--spacing-ahav2-inline-overlap",
+    "collection": "Spacing",
+    "path": "space/inline/overlap",
+    "type": "number",
+    "value": "-0.5rem",
+    "css": "var(--ahav2-scale-neg-8)",
+    "values": {
+      "sm": "-0.5rem",
+      "md": "-0.5rem",
+      "lg": "-0.5rem",
+      "xl": "-0.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-neg-8)",
+      "md": "var(--ahav2-scale-neg-8)",
+      "lg": "var(--ahav2-scale-neg-8)",
+      "xl": "var(--ahav2-scale-neg-8)"
+    },
+    "alias": "Primitives/scale/neg-8",
+    "description": "-8px at every breakpoint. Overlap between items side by side, e.g. the avatar stack in Donation Banner."
+  },
+  {
+    "name": "--spacing-ahav2-container-compact",
+    "collection": "Spacing",
+    "path": "space/container/compact",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "var(--ahav2-scale-12)",
+    "values": {
+      "sm": "0.75rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-12)",
+      "md": "var(--ahav2-scale-16)",
+      "lg": "var(--ahav2-scale-16)",
+      "xl": "var(--ahav2-scale-16)"
+    },
+    "alias": "Primitives/scale/12",
+    "description": "Padding inside compact cards (Search Result). 16px, 12px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-container-standard",
+    "collection": "Spacing",
+    "path": "space/container/standard",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-20)",
+      "lg": "var(--ahav2-scale-20)",
+      "xl": "var(--ahav2-scale-20)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Padding inside standard cards (Media + Content, Simple, Hero). 20px, 16px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-container-feature",
+    "collection": "Spacing",
+    "path": "space/container/feature",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "var(--ahav2-scale-24)",
+    "values": {
+      "sm": "1.5rem",
+      "md": "1.75rem",
+      "lg": "1.75rem",
+      "xl": "1.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-24)",
+      "md": "var(--ahav2-scale-28)",
+      "lg": "var(--ahav2-scale-28)",
+      "xl": "var(--ahav2-scale-28)"
+    },
+    "alias": "Primitives/scale/24",
+    "description": "Padding inside feature cards and banners (Icon, Numbered, Contact Info, Board Member, Image Banner). 28px, 24px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-container-block-y",
+    "collection": "Spacing",
+    "path": "space/container/block-y",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "2rem",
+      "lg": "4rem",
+      "xl": "4rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-64)",
+      "xl": "var(--ahav2-scale-64)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Top and bottom padding inside content blocks (Media + Content). Sides use grid/margin. 64px, 16px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-container-block-x",
+    "collection": "Spacing",
+    "path": "space/container/block-x",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "2rem",
+      "lg": "4rem",
+      "xl": "4rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-64)",
+      "xl": "var(--ahav2-scale-64)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Side padding inside content blocks (Media + Content). 64px, 32px on md, 16px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-layout-media-gap",
+    "collection": "Spacing",
+    "path": "space/layout/media-gap",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1.5rem",
+      "lg": "7rem",
+      "xl": "7rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-24)",
+      "lg": "var(--ahav2-scale-112)",
+      "xl": "var(--ahav2-scale-112)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Gap between media and content in content blocks. Side by side at xl and lg, stacked at md and sm."
+  },
+  {
+    "name": "--spacing-ahav2-layout-actions-gap",
+    "collection": "Spacing",
+    "path": "space/layout/actions-gap",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "var(--ahav2-scale-24)",
+    "values": {
+      "sm": "1.5rem",
+      "md": "2rem",
+      "lg": "2rem",
+      "xl": "2rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-24)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-32)",
+      "xl": "var(--ahav2-scale-32)"
+    },
+    "alias": "Primitives/scale/24",
+    "description": "Gap between text and the buttons below it in content blocks. 32px, 24px on sm."
+  },
+  {
+    "name": "--spacing-ahav2-layout-card-media-gap",
+    "collection": "Spacing",
+    "path": "space/layout/card-media-gap",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-20)",
+      "lg": "var(--ahav2-scale-20)",
+      "xl": "var(--ahav2-scale-20)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Gap between media and content in stacked (vertical) cards. Matches card padding: 20 at xl/lg/md, 16 at sm."
+  },
+  {
+    "name": "--spacing-ahav2-section-inset-y",
+    "collection": "Spacing",
+    "path": "space/section/inset-y",
+    "type": "number",
+    "value": "0",
+    "css": "var(--ahav2-scale-0)",
+    "values": {
+      "sm": "0",
+      "md": "8rem",
+      "lg": "8rem",
+      "xl": "8rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-0)",
+      "md": "var(--ahav2-scale-128)",
+      "lg": "var(--ahav2-scale-128)",
+      "xl": "var(--ahav2-scale-128)"
+    },
+    "alias": "Primitives/scale/0",
+    "description": "Top and bottom padding of a page section (Hero Image Banner). 0 on sm, where the image sits on top. Sides use grid/margin."
+  },
+  {
+    "name": "--spacing-ahav2-inset-3xs",
+    "collection": "Spacing",
+    "path": "space/inset/3xs",
+    "type": "number",
+    "value": "0.125rem",
+    "css": "var(--ahav2-scale-2)",
+    "values": {
+      "sm": "0.125rem",
+      "md": "0.125rem",
+      "lg": "0.125rem",
+      "xl": "0.125rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-2)",
+      "md": "var(--ahav2-scale-2)",
+      "lg": "var(--ahav2-scale-2)",
+      "xl": "var(--ahav2-scale-2)"
+    },
+    "alias": "Primitives/scale/2",
+    "description": "2px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-2xs",
+    "collection": "Spacing",
+    "path": "space/inset/2xs",
+    "type": "number",
+    "value": "0.25rem",
+    "css": "var(--ahav2-scale-4)",
+    "values": {
+      "sm": "0.25rem",
+      "md": "0.25rem",
+      "lg": "0.25rem",
+      "xl": "0.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-4)",
+      "md": "var(--ahav2-scale-4)",
+      "lg": "var(--ahav2-scale-4)",
+      "xl": "var(--ahav2-scale-4)"
+    },
+    "alias": "Primitives/scale/4",
+    "description": "4px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-xs",
+    "collection": "Spacing",
+    "path": "space/inset/xs",
+    "type": "number",
+    "value": "0.5rem",
+    "css": "var(--ahav2-scale-8)",
+    "values": {
+      "sm": "0.5rem",
+      "md": "0.5rem",
+      "lg": "0.5rem",
+      "xl": "0.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-8)",
+      "md": "var(--ahav2-scale-8)",
+      "lg": "var(--ahav2-scale-8)",
+      "xl": "var(--ahav2-scale-8)"
+    },
+    "alias": "Primitives/scale/8",
+    "description": "8px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-sm",
+    "collection": "Spacing",
+    "path": "space/inset/sm",
+    "type": "number",
+    "value": "0.75rem",
+    "css": "var(--ahav2-scale-12)",
+    "values": {
+      "sm": "0.75rem",
+      "md": "0.75rem",
+      "lg": "0.75rem",
+      "xl": "0.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-12)",
+      "md": "var(--ahav2-scale-12)",
+      "lg": "var(--ahav2-scale-12)",
+      "xl": "var(--ahav2-scale-12)"
+    },
+    "alias": "Primitives/scale/12",
+    "description": "12px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-md",
+    "collection": "Spacing",
+    "path": "space/inset/md",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-16)",
+      "lg": "var(--ahav2-scale-16)",
+      "xl": "var(--ahav2-scale-16)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "16px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-lg",
+    "collection": "Spacing",
+    "path": "space/inset/lg",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "var(--ahav2-scale-20)",
+    "values": {
+      "sm": "1.25rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-20)",
+      "md": "var(--ahav2-scale-20)",
+      "lg": "var(--ahav2-scale-20)",
+      "xl": "var(--ahav2-scale-20)"
+    },
+    "alias": "Primitives/scale/20",
+    "description": "20px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-xl",
+    "collection": "Spacing",
+    "path": "space/inset/xl",
+    "type": "number",
+    "value": "1.5rem",
+    "css": "var(--ahav2-scale-24)",
+    "values": {
+      "sm": "1.5rem",
+      "md": "1.5rem",
+      "lg": "1.5rem",
+      "xl": "1.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-24)",
+      "md": "var(--ahav2-scale-24)",
+      "lg": "var(--ahav2-scale-24)",
+      "xl": "var(--ahav2-scale-24)"
+    },
+    "alias": "Primitives/scale/24",
+    "description": "24px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-2xl",
+    "collection": "Spacing",
+    "path": "space/inset/2xl",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "var(--ahav2-scale-28)",
+    "values": {
+      "sm": "1.75rem",
+      "md": "1.75rem",
+      "lg": "1.75rem",
+      "xl": "1.75rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-28)",
+      "md": "var(--ahav2-scale-28)",
+      "lg": "var(--ahav2-scale-28)",
+      "xl": "var(--ahav2-scale-28)"
+    },
+    "alias": "Primitives/scale/28",
+    "description": "28px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-3xl",
+    "collection": "Spacing",
+    "path": "space/inset/3xl",
+    "type": "number",
+    "value": "2rem",
+    "css": "var(--ahav2-scale-32)",
+    "values": {
+      "sm": "2rem",
+      "md": "2rem",
+      "lg": "2rem",
+      "xl": "2rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-32)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-32)",
+      "xl": "var(--ahav2-scale-32)"
+    },
+    "alias": "Primitives/scale/32",
+    "description": "32px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--spacing-ahav2-inset-4xl",
+    "collection": "Spacing",
+    "path": "space/inset/4xl",
+    "type": "number",
+    "value": "3rem",
+    "css": "var(--ahav2-scale-48)",
+    "values": {
+      "sm": "3rem",
+      "md": "3rem",
+      "lg": "3rem",
+      "xl": "3rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-48)",
+      "md": "var(--ahav2-scale-48)",
+      "lg": "var(--ahav2-scale-48)",
+      "xl": "var(--ahav2-scale-48)"
+    },
+    "alias": "Primitives/scale/48",
+    "description": "48px at every breakpoint. Padding: space between a container edge and its content."
+  },
+  {
+    "name": "--ahav2-type-display-font-family",
+    "collection": "Typography",
+    "path": "type/display/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-display-font-size",
+    "collection": "Typography",
+    "path": "type/display/font-size",
+    "type": "number",
+    "value": "2.75rem",
+    "css": "var(--ahav2-font-size-44)",
+    "values": {
+      "sm": "2.75rem",
+      "md": "4.5rem",
+      "lg": "4.5rem",
+      "xl": "4.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-44)",
+      "md": "var(--ahav2-font-size-72)",
+      "lg": "var(--ahav2-font-size-72)",
+      "xl": "var(--ahav2-font-size-72)"
+    },
+    "alias": "Primitives/font/size/44"
+  },
+  {
+    "name": "--ahav2-type-display-line-height",
+    "collection": "Typography",
+    "path": "type/display/line-height",
+    "type": "number",
+    "value": "1.2",
+    "css": "var(--ahav2-font-line-height-120)",
+    "values": {
+      "sm": "1.2",
+      "md": "1.2",
+      "lg": "1.2",
+      "xl": "1.2"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-120)",
+      "md": "var(--ahav2-font-line-height-120)",
+      "lg": "var(--ahav2-font-line-height-120)",
+      "xl": "var(--ahav2-font-line-height-120)"
+    },
+    "alias": "Primitives/font/line-height/120",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-display-font-weight",
+    "collection": "Typography",
+    "path": "type/display/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-display-font-style",
+    "collection": "Typography",
+    "path": "type/display/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-title-lg-font-family",
+    "collection": "Typography",
+    "path": "type/title/lg/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-title-lg-font-size",
+    "collection": "Typography",
+    "path": "type/title/lg/font-size",
+    "type": "number",
+    "value": "2.25rem",
+    "css": "var(--ahav2-font-size-36)",
+    "values": {
+      "sm": "2.25rem",
+      "md": "3.5rem",
+      "lg": "3.5rem",
+      "xl": "3.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-36)",
+      "md": "var(--ahav2-font-size-56)",
+      "lg": "var(--ahav2-font-size-56)",
+      "xl": "var(--ahav2-font-size-56)"
+    },
+    "alias": "Primitives/font/size/36"
+  },
+  {
+    "name": "--ahav2-type-title-lg-line-height",
+    "collection": "Typography",
+    "path": "type/title/lg/line-height",
+    "type": "number",
+    "value": "1.2",
+    "css": "var(--ahav2-font-line-height-120)",
+    "values": {
+      "sm": "1.2",
+      "md": "1.2",
+      "lg": "1.2",
+      "xl": "1.2"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-120)",
+      "md": "var(--ahav2-font-line-height-120)",
+      "lg": "var(--ahav2-font-line-height-120)",
+      "xl": "var(--ahav2-font-line-height-120)"
+    },
+    "alias": "Primitives/font/line-height/120",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-title-lg-font-weight",
+    "collection": "Typography",
+    "path": "type/title/lg/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-title-lg-font-style",
+    "collection": "Typography",
+    "path": "type/title/lg/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-title-md-font-family",
+    "collection": "Typography",
+    "path": "type/title/md/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-title-md-font-size",
+    "collection": "Typography",
+    "path": "type/title/md/font-size",
+    "type": "number",
+    "value": "2.25rem",
+    "css": "var(--ahav2-font-size-36)",
+    "values": {
+      "sm": "2.25rem",
+      "md": "3rem",
+      "lg": "3rem",
+      "xl": "3rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-36)",
+      "md": "var(--ahav2-font-size-48)",
+      "lg": "var(--ahav2-font-size-48)",
+      "xl": "var(--ahav2-font-size-48)"
+    },
+    "alias": "Primitives/font/size/36"
+  },
+  {
+    "name": "--ahav2-type-title-md-line-height",
+    "collection": "Typography",
+    "path": "type/title/md/line-height",
+    "type": "number",
+    "value": "1.2",
+    "css": "var(--ahav2-font-line-height-120)",
+    "values": {
+      "sm": "1.2",
+      "md": "1.2",
+      "lg": "1.2",
+      "xl": "1.2"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-120)",
+      "md": "var(--ahav2-font-line-height-120)",
+      "lg": "var(--ahav2-font-line-height-120)",
+      "xl": "var(--ahav2-font-line-height-120)"
+    },
+    "alias": "Primitives/font/line-height/120",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-title-md-font-weight",
+    "collection": "Typography",
+    "path": "type/title/md/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-title-md-font-style",
+    "collection": "Typography",
+    "path": "type/title/md/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-header-lg-font-family",
+    "collection": "Typography",
+    "path": "type/header/lg/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-header-lg-font-size",
+    "collection": "Typography",
+    "path": "type/header/lg/font-size",
+    "type": "number",
+    "value": "1.75rem",
+    "css": "var(--ahav2-font-size-28)",
+    "values": {
+      "sm": "1.75rem",
+      "md": "2rem",
+      "lg": "2rem",
+      "xl": "2rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-28)",
+      "md": "var(--ahav2-font-size-32)",
+      "lg": "var(--ahav2-font-size-32)",
+      "xl": "var(--ahav2-font-size-32)"
+    },
+    "alias": "Primitives/font/size/28"
+  },
+  {
+    "name": "--ahav2-type-header-lg-line-height",
+    "collection": "Typography",
+    "path": "type/header/lg/line-height",
+    "type": "number",
+    "value": "1.3",
+    "css": "var(--ahav2-font-line-height-130)",
+    "values": {
+      "sm": "1.3",
+      "md": "1.2",
+      "lg": "1.2",
+      "xl": "1.2"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-130)",
+      "md": "var(--ahav2-font-line-height-120)",
+      "lg": "var(--ahav2-font-line-height-120)",
+      "xl": "var(--ahav2-font-line-height-120)"
+    },
+    "alias": "Primitives/font/line-height/130",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-header-lg-font-weight",
+    "collection": "Typography",
+    "path": "type/header/lg/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-header-lg-font-style",
+    "collection": "Typography",
+    "path": "type/header/lg/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-header-md-font-family",
+    "collection": "Typography",
+    "path": "type/header/md/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-header-md-font-size",
+    "collection": "Typography",
+    "path": "type/header/md/font-size",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "var(--ahav2-font-size-20)",
+    "values": {
+      "sm": "1.25rem",
+      "md": "1.5rem",
+      "lg": "1.5rem",
+      "xl": "1.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-20)",
+      "md": "var(--ahav2-font-size-24)",
+      "lg": "var(--ahav2-font-size-24)",
+      "xl": "var(--ahav2-font-size-24)"
+    },
+    "alias": "Primitives/font/size/20"
+  },
+  {
+    "name": "--ahav2-type-header-md-line-height",
+    "collection": "Typography",
+    "path": "type/header/md/line-height",
+    "type": "number",
+    "value": "1.3",
+    "css": "var(--ahav2-font-line-height-130)",
+    "values": {
+      "sm": "1.3",
+      "md": "1.3",
+      "lg": "1.3",
+      "xl": "1.3"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-130)",
+      "md": "var(--ahav2-font-line-height-130)",
+      "lg": "var(--ahav2-font-line-height-130)",
+      "xl": "var(--ahav2-font-line-height-130)"
+    },
+    "alias": "Primitives/font/line-height/130",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-header-md-font-weight",
+    "collection": "Typography",
+    "path": "type/header/md/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-header-md-font-style",
+    "collection": "Typography",
+    "path": "type/header/md/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-header-sm-font-family",
+    "collection": "Typography",
+    "path": "type/header/sm/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-header-sm-font-size",
+    "collection": "Typography",
+    "path": "type/header/sm/font-size",
+    "type": "number",
+    "value": "1.125rem",
+    "css": "var(--ahav2-font-size-18)",
+    "values": {
+      "sm": "1.125rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-18)",
+      "md": "var(--ahav2-font-size-20)",
+      "lg": "var(--ahav2-font-size-20)",
+      "xl": "var(--ahav2-font-size-20)"
+    },
+    "alias": "Primitives/font/size/18"
+  },
+  {
+    "name": "--ahav2-type-header-sm-line-height",
+    "collection": "Typography",
+    "path": "type/header/sm/line-height",
+    "type": "number",
+    "value": "1.6",
+    "css": "var(--ahav2-font-line-height-160)",
+    "values": {
+      "sm": "1.6",
+      "md": "1.3",
+      "lg": "1.3",
+      "xl": "1.3"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-160)",
+      "md": "var(--ahav2-font-line-height-130)",
+      "lg": "var(--ahav2-font-line-height-130)",
+      "xl": "var(--ahav2-font-line-height-130)"
+    },
+    "alias": "Primitives/font/line-height/160",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-header-sm-font-weight",
+    "collection": "Typography",
+    "path": "type/header/sm/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-header-sm-font-style",
+    "collection": "Typography",
+    "path": "type/header/sm/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-header-xs-font-family",
+    "collection": "Typography",
+    "path": "type/header/xs/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-header-xs-font-size",
+    "collection": "Typography",
+    "path": "type/header/xs/font-size",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-font-size-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-16)",
+      "md": "var(--ahav2-font-size-16)",
+      "lg": "var(--ahav2-font-size-16)",
+      "xl": "var(--ahav2-font-size-16)"
+    },
+    "alias": "Primitives/font/size/16"
+  },
+  {
+    "name": "--ahav2-type-header-xs-line-height",
+    "collection": "Typography",
+    "path": "type/header/xs/line-height",
+    "type": "number",
+    "value": "1.6",
+    "css": "var(--ahav2-font-line-height-160)",
+    "values": {
+      "sm": "1.6",
+      "md": "1.6",
+      "lg": "1.6",
+      "xl": "1.6"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-160)",
+      "md": "var(--ahav2-font-line-height-160)",
+      "lg": "var(--ahav2-font-line-height-160)",
+      "xl": "var(--ahav2-font-line-height-160)"
+    },
+    "alias": "Primitives/font/line-height/160",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-header-xs-font-weight",
+    "collection": "Typography",
+    "path": "type/header/xs/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-header-xs-font-style",
+    "collection": "Typography",
+    "path": "type/header/xs/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-lg-font-family",
+    "collection": "Typography",
+    "path": "type/body/lg/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-body-lg-font-size",
+    "collection": "Typography",
+    "path": "type/body/lg/font-size",
+    "type": "number",
+    "value": "1.125rem",
+    "css": "var(--ahav2-font-size-18)",
+    "values": {
+      "sm": "1.125rem",
+      "md": "1.25rem",
+      "lg": "1.25rem",
+      "xl": "1.25rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-18)",
+      "md": "var(--ahav2-font-size-20)",
+      "lg": "var(--ahav2-font-size-20)",
+      "xl": "var(--ahav2-font-size-20)"
+    },
+    "alias": "Primitives/font/size/18"
+  },
+  {
+    "name": "--ahav2-type-body-lg-line-height",
+    "collection": "Typography",
+    "path": "type/body/lg/line-height",
+    "type": "number",
+    "value": "1.6",
+    "css": "var(--ahav2-font-line-height-160)",
+    "values": {
+      "sm": "1.6",
+      "md": "1.6",
+      "lg": "1.6",
+      "xl": "1.6"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-160)",
+      "md": "var(--ahav2-font-line-height-160)",
+      "lg": "var(--ahav2-font-line-height-160)",
+      "xl": "var(--ahav2-font-line-height-160)"
+    },
+    "alias": "Primitives/font/line-height/160",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-body-lg-font-weight",
+    "collection": "Typography",
+    "path": "type/body/lg/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-lg-font-style",
+    "collection": "Typography",
+    "path": "type/body/lg/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-lg-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/lg/italic/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-lg-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/lg/italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-lg-bold-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/lg/bold-italic/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-lg-bold-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/lg/bold-italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-lg-bold-font-weight",
+    "collection": "Typography",
+    "path": "type/body/lg/bold/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-lg-bold-font-style",
+    "collection": "Typography",
+    "path": "type/body/lg/bold/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-md-font-family",
+    "collection": "Typography",
+    "path": "type/body/md/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-body-md-font-size",
+    "collection": "Typography",
+    "path": "type/body/md/font-size",
+    "type": "number",
+    "value": "0.875rem",
+    "css": "var(--ahav2-font-size-14)",
+    "values": {
+      "sm": "0.875rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-14)",
+      "md": "var(--ahav2-font-size-16)",
+      "lg": "var(--ahav2-font-size-16)",
+      "xl": "var(--ahav2-font-size-16)"
+    },
+    "alias": "Primitives/font/size/14"
+  },
+  {
+    "name": "--ahav2-type-body-md-line-height",
+    "collection": "Typography",
+    "path": "type/body/md/line-height",
+    "type": "number",
+    "value": "1.6",
+    "css": "var(--ahav2-font-line-height-160)",
+    "values": {
+      "sm": "1.6",
+      "md": "1.6",
+      "lg": "1.6",
+      "xl": "1.6"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-160)",
+      "md": "var(--ahav2-font-line-height-160)",
+      "lg": "var(--ahav2-font-line-height-160)",
+      "xl": "var(--ahav2-font-line-height-160)"
+    },
+    "alias": "Primitives/font/line-height/160",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-body-md-font-weight",
+    "collection": "Typography",
+    "path": "type/body/md/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-md-font-style",
+    "collection": "Typography",
+    "path": "type/body/md/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-md-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/md/italic/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-md-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/md/italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-md-bold-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/md/bold-italic/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-md-bold-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/md/bold-italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-md-bold-font-weight",
+    "collection": "Typography",
+    "path": "type/body/md/bold/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-md-bold-font-style",
+    "collection": "Typography",
+    "path": "type/body/md/bold/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-sm-font-family",
+    "collection": "Typography",
+    "path": "type/body/sm/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-body-sm-font-size",
+    "collection": "Typography",
+    "path": "type/body/sm/font-size",
+    "type": "number",
+    "value": "0.875rem",
+    "css": "var(--ahav2-font-size-14)",
+    "values": {
+      "sm": "0.875rem",
+      "md": "0.875rem",
+      "lg": "0.875rem",
+      "xl": "0.875rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-14)",
+      "md": "var(--ahav2-font-size-14)",
+      "lg": "var(--ahav2-font-size-14)",
+      "xl": "var(--ahav2-font-size-14)"
+    },
+    "alias": "Primitives/font/size/14"
+  },
+  {
+    "name": "--ahav2-type-body-sm-line-height",
+    "collection": "Typography",
+    "path": "type/body/sm/line-height",
+    "type": "number",
+    "value": "1.6",
+    "css": "var(--ahav2-font-line-height-160)",
+    "values": {
+      "sm": "1.6",
+      "md": "1.6",
+      "lg": "1.6",
+      "xl": "1.6"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-160)",
+      "md": "var(--ahav2-font-line-height-160)",
+      "lg": "var(--ahav2-font-line-height-160)",
+      "xl": "var(--ahav2-font-line-height-160)"
+    },
+    "alias": "Primitives/font/line-height/160",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-body-sm-font-weight",
+    "collection": "Typography",
+    "path": "type/body/sm/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-sm-font-style",
+    "collection": "Typography",
+    "path": "type/body/sm/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-body-sm-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/sm/italic/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-body-sm-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/sm/italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-sm-bold-italic-font-weight",
+    "collection": "Typography",
+    "path": "type/body/sm/bold-italic/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-sm-bold-italic-font-style",
+    "collection": "Typography",
+    "path": "type/body/sm/bold-italic/font-style",
+    "type": "string",
+    "value": "italic",
+    "css": "var(--ahav2-font-style-italic)",
+    "values": {
+      "sm": "italic",
+      "md": "italic",
+      "lg": "italic",
+      "xl": "italic"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-italic)",
+      "md": "var(--ahav2-font-style-italic)",
+      "lg": "var(--ahav2-font-style-italic)",
+      "xl": "var(--ahav2-font-style-italic)"
+    },
+    "alias": "Primitives/font/style/italic"
+  },
+  {
+    "name": "--ahav2-type-body-sm-bold-font-weight",
+    "collection": "Typography",
+    "path": "type/body/sm/bold/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-body-sm-bold-font-style",
+    "collection": "Typography",
+    "path": "type/body/sm/bold/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-label-lg-font-family",
+    "collection": "Typography",
+    "path": "type/label/lg/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-label-lg-font-size",
+    "collection": "Typography",
+    "path": "type/label/lg/font-size",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-font-size-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1rem",
+      "lg": "1rem",
+      "xl": "1rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-16)",
+      "md": "var(--ahav2-font-size-16)",
+      "lg": "var(--ahav2-font-size-16)",
+      "xl": "var(--ahav2-font-size-16)"
+    },
+    "alias": "Primitives/font/size/16"
+  },
+  {
+    "name": "--ahav2-type-label-lg-line-height",
+    "collection": "Typography",
+    "path": "type/label/lg/line-height",
+    "type": "number",
+    "value": "1",
+    "css": "var(--ahav2-font-line-height-100)",
+    "values": {
+      "sm": "1",
+      "md": "1",
+      "lg": "1",
+      "xl": "1"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-100)",
+      "md": "var(--ahav2-font-line-height-100)",
+      "lg": "var(--ahav2-font-line-height-100)",
+      "xl": "var(--ahav2-font-line-height-100)"
+    },
+    "alias": "Primitives/font/line-height/100",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-label-lg-font-weight",
+    "collection": "Typography",
+    "path": "type/label/lg/font-weight",
+    "type": "number",
+    "value": "700",
+    "css": "var(--ahav2-font-weight-bold)",
+    "values": {
+      "sm": "700",
+      "md": "700",
+      "lg": "700",
+      "xl": "700"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-bold)",
+      "md": "var(--ahav2-font-weight-bold)",
+      "lg": "var(--ahav2-font-weight-bold)",
+      "xl": "var(--ahav2-font-weight-bold)"
+    },
+    "alias": "Primitives/font/weight/bold"
+  },
+  {
+    "name": "--ahav2-type-label-lg-font-style",
+    "collection": "Typography",
+    "path": "type/label/lg/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-type-label-sm-font-family",
+    "collection": "Typography",
+    "path": "type/label/sm/font-family",
+    "type": "string",
+    "value": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+    "css": "var(--font-ahav2-lub-dub)",
+    "values": {
+      "sm": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "md": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "lg": "var(--font-lub-dub, Arial, Helvetica, sans-serif)",
+      "xl": "var(--font-lub-dub, Arial, Helvetica, sans-serif)"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--font-ahav2-lub-dub)",
+      "md": "var(--font-ahav2-lub-dub)",
+      "lg": "var(--font-ahav2-lub-dub)",
+      "xl": "var(--font-ahav2-lub-dub)"
+    },
+    "alias": "Primitives/font/family/lub-dub"
+  },
+  {
+    "name": "--ahav2-type-label-sm-font-size",
+    "collection": "Typography",
+    "path": "type/label/sm/font-size",
+    "type": "number",
+    "value": "0.875rem",
+    "css": "var(--ahav2-font-size-14)",
+    "values": {
+      "sm": "0.875rem",
+      "md": "0.875rem",
+      "lg": "0.875rem",
+      "xl": "0.875rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-size-14)",
+      "md": "var(--ahav2-font-size-14)",
+      "lg": "var(--ahav2-font-size-14)",
+      "xl": "var(--ahav2-font-size-14)"
+    },
+    "alias": "Primitives/font/size/14"
+  },
+  {
+    "name": "--ahav2-type-label-sm-line-height",
+    "collection": "Typography",
+    "path": "type/label/sm/line-height",
+    "type": "number",
+    "value": "1",
+    "css": "var(--ahav2-font-line-height-100)",
+    "values": {
+      "sm": "1",
+      "md": "1",
+      "lg": "1",
+      "xl": "1"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-line-height-100)",
+      "md": "var(--ahav2-font-line-height-100)",
+      "lg": "var(--ahav2-font-line-height-100)",
+      "xl": "var(--ahav2-font-line-height-100)"
+    },
+    "alias": "Primitives/font/line-height/100",
+    "description": "Percentage (%). Reference only: Figma reads a bound line height as px, so set this % directly in the text style."
+  },
+  {
+    "name": "--ahav2-type-label-sm-font-weight",
+    "collection": "Typography",
+    "path": "type/label/sm/font-weight",
+    "type": "number",
+    "value": "500",
+    "css": "var(--ahav2-font-weight-medium)",
+    "values": {
+      "sm": "500",
+      "md": "500",
+      "lg": "500",
+      "xl": "500"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-weight-medium)",
+      "md": "var(--ahav2-font-weight-medium)",
+      "lg": "var(--ahav2-font-weight-medium)",
+      "xl": "var(--ahav2-font-weight-medium)"
+    },
+    "alias": "Primitives/font/weight/medium"
+  },
+  {
+    "name": "--ahav2-type-label-sm-font-style",
+    "collection": "Typography",
+    "path": "type/label/sm/font-style",
+    "type": "string",
+    "value": "normal",
+    "css": "var(--ahav2-font-style-normal)",
+    "values": {
+      "sm": "normal",
+      "md": "normal",
+      "lg": "normal",
+      "xl": "normal"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-font-style-normal)",
+      "md": "var(--ahav2-font-style-normal)",
+      "lg": "var(--ahav2-font-style-normal)",
+      "xl": "var(--ahav2-font-style-normal)"
+    },
+    "alias": "Primitives/font/style/normal"
+  },
+  {
+    "name": "--ahav2-grid-columns",
+    "collection": "Grid",
+    "path": "grid/columns",
+    "type": "number",
+    "value": "4",
+    "css": "4",
+    "values": {
+      "sm": "4",
+      "md": "8",
+      "lg": "12",
+      "xl": "12"
+    },
+    "cssByBreakpoint": {
+      "sm": "4",
+      "md": "8",
+      "lg": "12",
+      "xl": "12"
+    },
+    "alias": null,
+    "description": "Column count. Link to a layout grid's column count."
+  },
+  {
+    "name": "--ahav2-grid-margin",
+    "collection": "Grid",
+    "path": "grid/margin",
+    "type": "number",
+    "value": "1.25rem",
+    "css": "var(--ahav2-scale-20)",
+    "values": {
+      "sm": "1.25rem",
+      "md": "2rem",
+      "lg": "4rem",
+      "xl": "6rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-20)",
+      "md": "var(--ahav2-scale-32)",
+      "lg": "var(--ahav2-scale-64)",
+      "xl": "var(--ahav2-scale-96)"
+    },
+    "alias": "Primitives/scale/20",
+    "description": "Page margin. Fixed per breakpoint; link to a layout grid's margin."
+  },
+  {
+    "name": "--ahav2-grid-gutter",
+    "collection": "Grid",
+    "path": "grid/gutter",
+    "type": "number",
+    "value": "1rem",
+    "css": "var(--ahav2-scale-16)",
+    "values": {
+      "sm": "1rem",
+      "md": "1.5rem",
+      "lg": "1.5rem",
+      "xl": "1.5rem"
+    },
+    "cssByBreakpoint": {
+      "sm": "var(--ahav2-scale-16)",
+      "md": "var(--ahav2-scale-24)",
+      "lg": "var(--ahav2-scale-24)",
+      "xl": "var(--ahav2-scale-24)"
+    },
+    "alias": "Primitives/scale/16",
+    "description": "Space between columns. Link to a layout grid's gutter."
+  }
+]

@@ -1,0 +1,29 @@
+﻿---
+ID: "d604f71b-86e1-4aeb-9bf0-4df6f86ada4b"
+Parent: "24b85561-347e-4835-9868-ba0fab0c5466"
+Template: "1cf4ddb5-322c-4c2d-992f-33dbe2d29cc7"
+Path: /sitecore/content/AHA/Heart/Data/Global Nav Mega Menus/Mega Menus/About Us
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T105727Z
+    - ID: "81183c3f-2684-4c67-8bba-5f068090f885"
+      Hint: MenuLinkTitle
+      Value: About Us
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "40b8ade9-d600-48af-9965-d31c0bc2324c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T105733Z

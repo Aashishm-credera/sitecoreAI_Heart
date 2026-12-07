@@ -1,0 +1,187 @@
+﻿---
+ID: "fefcd0f2-254b-4858-a1ac-490f74ffdf07"
+Parent: "505f0ce2-2b77-4784-bb02-e3d06ad27d93"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: /sitecore/content/AHA/Heart/Presentation/Partial Designs/Footer
+BranchID: "8204a950-cbaa-4d06-878b-11ced5ddc1ad"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: footer
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{8D270A6F-3CEA-486A-921C-A85E29BD668A}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ceff651d-4700-48c0-9987-fc30d9b23f60"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{EB21FBE8-48A0-424C-B003-0B5A852282BF}"
+          p:before="*"
+          s:ds="9cc2d65c-57e6-41d8-8c91-40b1a3f6a8fc"
+          s:id="{5A9F8652-1251-46DB-970A-1A42372CB246}"
+          s:par="FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1&amp;Include in schema"
+          s:ph="headless-footer" />
+        <r
+          uid="{49FBCCE5-3FF1-4F16-AD8A-02B1CE65E75C}"
+          p:after="r[@uid='{EB21FBE8-48A0-424C-B003-0B5A852282BF}']"
+          s:ds="{DB7C67B1-8228-4004-8235-1F3846EFC58B}"
+          s:id="{1FF022DB-17E0-4C66-8637-8A7E5BAEA137}"
+          s:par="FieldNames=%7B6B258228-23BB-41AF-9084-0E766D456A58%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{D6499184-397D-4A84-A651-3DF10050E4DF}"
+          p:after="r[@uid='{49FBCCE5-3FF1-4F16-AD8A-02B1CE65E75C}']"
+          s:ds="{F856AD8B-93F1-4B27-96C4-8EBBAA0854A2}"
+          s:id="{1FF022DB-17E0-4C66-8637-8A7E5BAEA137}"
+          s:par="FieldNames=%7B6B258228-23BB-41AF-9084-0E766D456A58%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{F7F26EC5-7849-4FF0-AD16-01FADA388B96}"
+          p:after="r[@uid='{D6499184-397D-4A84-A651-3DF10050E4DF}']"
+          s:ds="{EFE66636-582D-4A09-83F5-6F7BDBC909DE}"
+          s:id="{1FF022DB-17E0-4C66-8637-8A7E5BAEA137}"
+          s:par="FieldNames=%7B6B258228-23BB-41AF-9084-0E766D456A58%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{8AFE5EB8-F27D-409F-880B-768B4B5F34E7}"
+          p:after="r[@uid='{F7F26EC5-7849-4FF0-AD16-01FADA388B96}']"
+          s:ds="a17e8d85-62e0-402d-a88b-f67b7282204b"
+          s:id="{BB33DF0C-8691-4688-BD6E-D142B3AFA773}"
+          s:par="FieldNames=%7B1DB5445F-ACAA-4CCC-B9CE-07E6C5B62742%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{95343521-CD45-49F9-875E-05002AD2C4FF}"
+          p:after="r[@uid='{8AFE5EB8-F27D-409F-880B-768B4B5F34E7}']"
+          s:ds="4e1de921-7e1b-4049-ad37-890a786b641f"
+          s:id="{BB33DF0C-8691-4688-BD6E-D142B3AFA773}"
+          s:par="FieldNames=%7BB20F8F7E-0935-4B58-AACD-B2F3ECEBC923%7D&amp;Styles=%7C%7B3E79308B-8CA4-4F68-A152-06D943D2B315%7D&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{8945C201-A0B0-4019-A367-4C29A8EC4873}"
+          p:after="r[@uid='{95343521-CD45-49F9-875E-05002AD2C4FF}']"
+          s:ds="d7915910-4e04-43c1-9f49-40f1f847f531"
+          s:id="{D80EB296-3B9B-42AE-B950-863C6B01D3B3}"
+          s:par="FieldNames=%7B8BC4BA83-3834-4A5B-AA90-A2F04037E328%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=15&amp;Include in schema"
+          s:ph="/headless-footer/footer-col1-1" />
+        <r
+          uid="{7D46DCB8-A989-496F-9BD7-E2032A361F19}"
+          p:after="r[@uid='{8945C201-A0B0-4019-A367-4C29A8EC4873}']"
+          s:ds="cb094c17-3b48-4a7e-8736-86ddad79bbcf"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles=%7C%7B427EC230-634B-4D25-832D-A0C2DC2EF33E%7D&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7&amp;Include in schema"
+          s:ph="/headless-footer/footer-col2-1" />
+        <r
+          uid="{80621849-B149-4782-B87F-AA8D69EA54DD}"
+          p:after="r[@uid='{7D46DCB8-A989-496F-9BD7-E2032A361F19}']"
+          s:ds="79330bda-a866-48bb-8481-fce679c8b7bc"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles=%7C%7B427EC230-634B-4D25-832D-A0C2DC2EF33E%7D&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8&amp;Include in schema"
+          s:ph="/headless-footer/footer-col2-1" />
+        <r
+          uid="{C3D5E964-C713-4B16-A278-5F9CE36C1393}"
+          p:after="r[@uid='{80621849-B149-4782-B87F-AA8D69EA54DD}']"
+          s:ds="d297abe2-b15c-4e46-a216-50f735397c4a"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9&amp;Include in schema"
+          s:ph="/headless-footer/footer-col2-1" />
+        <r
+          uid="{257C0CE4-7935-4049-91E7-D0C838A24D24}"
+          p:after="r[@uid='{C3D5E964-C713-4B16-A278-5F9CE36C1393}']"
+          s:ds="088d397e-569d-4c11-adbe-a673312429ec"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=10&amp;Include in schema"
+          s:ph="/headless-footer/footer-col3-1" />
+        <r
+          uid="{FC3688AD-43A7-4E66-BC10-DB5290B598DF}"
+          p:after="r[@uid='{257C0CE4-7935-4049-91E7-D0C838A24D24}']"
+          s:ds="456aad61-566d-403f-a575-41f5aef0aebc"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=11&amp;Include in schema"
+          s:ph="/headless-footer/footer-col3-1" />
+        <r
+          uid="{ADE40798-9687-482C-A8A1-A826CF5ECF3F}"
+          p:after="r[@uid='{FC3688AD-43A7-4E66-BC10-DB5290B598DF}']"
+          s:ds="209bfd32-afcc-48d6-b36f-98873d910458"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=12&amp;Include in schema"
+          s:ph="/headless-footer/footer-col4-1" />
+        <r
+          uid="{F754875B-E29E-4F1B-B196-366609F4BE49}"
+          p:after="r[@uid='{ADE40798-9687-482C-A8A1-A826CF5ECF3F}']"
+          s:ds="eaa31fd9-cbc6-4bcd-b3ef-0c929b034c76"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=13&amp;Include in schema"
+          s:ph="/headless-footer/footer-col4-1" />
+        <r
+          uid="{FD493CCC-84C7-46F8-A019-DA14E37346E9}"
+          p:after="r[@uid='{F754875B-E29E-4F1B-B196-366609F4BE49}']"
+          s:ds="4be32984-50b9-40db-ab36-f4f5daa7c8db"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BC96F83F7-6204-4FF0-890A-7D93F56687FC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=18&amp;Include in schema"
+          s:ph="/headless-footer/footer-row1-1" />
+        <r
+          uid="{D7679F76-87E6-44F7-8160-A51AF61D2DD9}"
+          p:after="r[@uid='{FD493CCC-84C7-46F8-A019-DA14E37346E9}']"
+          s:ds="ad7102d8-c87a-4fae-a3b8-d7f9543c9173"
+          s:id="{D80EB296-3B9B-42AE-B950-863C6B01D3B3}"
+          s:par="FieldNames=%7BF476438B-4078-4D94-AADF-29EED2ADD67E%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=16&amp;Include in schema"
+          s:ph="/headless-footer/footer-row1-1" />
+        <r
+          uid="{15647C73-1250-4ECD-82E4-548883BE3A9C}"
+          p:after="r[@uid='{D7679F76-87E6-44F7-8160-A51AF61D2DD9}']"
+          s:ds="ab9ee15f-2a6a-4646-8454-0c86cf660392"
+          s:id="{9F015BE0-C6D8-4976-9782-803764F38DB8}"
+          s:par="FieldNames=%7BDC5BDBF7-AB94-4593-A703-AF6C7C1BA75C%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=14&amp;Include in schema"
+          s:ph="/headless-footer/footer-col4-1" />
+        <r
+          uid="{F4E08238-6958-41B9-B3B5-AFE8B6A5081D}"
+          p:after="*[1=2]"
+          s:ds="9902a974-c708-4ad9-b825-435099c489a9"
+          s:id="{E9898640-19E6-47BB-AEE2-E4645E6BEE58}"
+          s:par="FieldNames=%7B0A9E88D5-7F6C-4AFC-BB27-FE80C0A6E40F%7D&amp;Styles=%7C%7BAFEC1439-319F-440A-A7F1-01675DA9D0D8%7D&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=17&amp;Include in schema"
+          s:ph="/headless-footer/footer-row2-1" />
+      </d>
+    </r>
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{EDB00EAA-5ACA-4C4D-8B88-3195D992F980}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260923T222534Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mehedi@dataweavers.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mehedi@dataweavers.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "33879e23-ccca-49cf-864f-5065160758c1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261123T090710Z

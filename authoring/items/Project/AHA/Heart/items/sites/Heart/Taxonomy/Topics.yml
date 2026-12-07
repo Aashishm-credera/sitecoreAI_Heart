@@ -1,0 +1,23 @@
+﻿---
+ID: "d019b24a-e9ea-43bc-b5fa-b0993ba01616"
+Parent: "01e094a4-be4a-45cc-a112-7324674921f5"
+Template: "ec14ed70-9416-4a23-80e7-191247f36c73"
+Path: /sitecore/content/AHA/Heart/Taxonomy/Topics
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261207T090937Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f72373d3-96f9-4b6a-9033-3ab5f016ada4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261207T090937Z

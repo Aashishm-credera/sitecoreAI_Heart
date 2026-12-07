@@ -1,0 +1,37 @@
+﻿---
+ID: "79330bda-a866-48bb-8481-fce679c8b7bc"
+Parent: "6f9a5ec9-f3f9-44da-9a06-ebb7c1dd7073"
+Template: "de2c31e3-9b13-44cc-b470-c036e28bd50e"
+Path: /sitecore/content/AHA/Heart/Data/Nav Link List/Global Footer/Column 1/Corporate Links
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "e9646adc-c821-4978-ad0e-102e6d8a430c"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "9fc6a71b-97e9-4213-a833-3e7d8d4cb038"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Corporate Links
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T140158Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8958324d-f0da-404c-a6fb-7591b554a9c1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T142732Z

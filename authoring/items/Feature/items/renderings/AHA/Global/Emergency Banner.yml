@@ -1,0 +1,77 @@
+﻿---
+ID: "1361d9cc-0dd7-4584-90c5-902fbe8448b2"
+Parent: "73982c85-7d38-4b37-a7ca-3842b67552de"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/AHA/Global/Emergency Banner
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: EmergencyBanner
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: /~/icon/apps/32x32/Warning (1).png
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query EmergencyBanner($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        id
+        MessageDetails: field(name: "Message Details") {
+          ...on LookupField {
+            targetItem {
+              id 
+              Message: field(name: "Message") { jsonValue }
+              Link: field(name: "Link") { jsonValue }
+              Icon: field(name: "Icon") { jsonValue }
+            }
+          }
+        }
+        HideDismissButton: field(name: "Hide Dismiss Button") { jsonValue }
+      }
+    }
+    
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: /sitecore/templates/Feature/AHA/Global/Emergency Banner/Emergency Banner
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{541410A1-45C1-4C1A-8489-24B6ED594D50}"
+- ID: "b4bbc0be-7619-4678-b2f7-947d84aa77a9"
+  Hint: Content Dependencies
+  Value: "{07BB8ABE-7A1D-4AF2-B7D6-BF5140AAAF21}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='Emergency Banner Folder']"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6732f383-f7c4-4435-a424-2705965323ed"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "69eca277-ace0-4a02-838e-fe23fd1c0600"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T094225Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "00ed3278-3fdf-4ada-917d-74ed37c3d845"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T075950Z

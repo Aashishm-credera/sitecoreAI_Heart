@@ -1,0 +1,39 @@
+﻿---
+ID: "4e1de921-7e1b-4049-ad37-890a786b641f"
+Parent: "42d77ce1-60fb-4885-9c9a-f2a628479a06"
+Template: "d653bbc7-ac5b-4c41-835b-a4cef94e218a"
+Path: /sitecore/content/AHA/Heart/Data/Base Buttons/Global Footer/Donate Now
+SharedFields:
+- ID: "114be359-9ea7-4df2-bb4d-34602db7caaf"
+  Hint: Icon
+  Value: "{8CC9119D-0235-4038-AB32-651D6FE66A45}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T090035Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6630e0a7-e785-410e-93c9-95b68d0d8ec3"
+    - ID: "ba325f39-a19b-4693-930e-44d07dc0cb2b"
+      Hint: Link
+      Value: |
+        <link text="Donate now" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T090417Z

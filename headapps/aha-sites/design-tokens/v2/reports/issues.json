@@ -1,0 +1,374 @@
+[
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Primitives/Value",
+    "path": "color/black/alpha-10",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-black-alpha-10"
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Primitives/Value",
+    "path": "color/black/alpha-7",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-black-alpha-7"
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Primitives/Value",
+    "path": "color/neutral/100",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-neutral-100"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Primitives/Value",
+    "path": "color/neutral/150",
+    "reason": "Web code syntax --color-neutral-100 does not follow the path.",
+    "actual": "--color-neutral-100",
+    "expected": "--color-neutral-150"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "text/error",
+    "reason": "Web code syntax --color-text-disabled does not follow the path.",
+    "actual": "--color-text-disabled",
+    "expected": "--color-text-error"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "icon/error",
+    "reason": "Web code syntax --color-icon-success does not follow the path.",
+    "actual": "--color-icon-success",
+    "expected": "--color-icon-error"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "surface/brand/primary-deep",
+    "reason": "Web code syntax --color-surface-brand-primary does not follow the path.",
+    "actual": "--color-surface-brand-primary",
+    "expected": "--color-surface-brand-primary-deep"
+  },
+  {
+    "code": "ALL_SCOPES",
+    "set": "Color/Light",
+    "path": "surface/canvas/black",
+    "reason": "Scoped to \"all\", so it appears in every property picker in Figma."
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "surface/canvas/black",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-surface-canvas-black"
+  },
+  {
+    "code": "ALL_SCOPES",
+    "set": "Color/Light",
+    "path": "surface/gradient/start",
+    "reason": "Scoped to \"all\", so it appears in every property picker in Figma."
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "surface/gradient/start",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-surface-gradient-start"
+  },
+  {
+    "code": "ALL_SCOPES",
+    "set": "Color/Light",
+    "path": "surface/gradient/end",
+    "reason": "Scoped to \"all\", so it appears in every property picker in Figma."
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "surface/gradient/end",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-surface-gradient-end"
+  },
+  {
+    "code": "PATH_CASE",
+    "set": "Color/Light",
+    "path": "button/primary/Color",
+    "reason": "Path has uppercase letters; every other variable is lowercase kebab-case."
+  },
+  {
+    "code": "ALL_SCOPES",
+    "set": "Color/Light",
+    "path": "button/primary/Color",
+    "reason": "Scoped to \"all\", so it appears in every property picker in Figma."
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "button/primary/Color",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-button-primary-color"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/bg/hover-end",
+    "reason": "Web code syntax --color-action-primary-bg-hover-end does not follow the path.",
+    "actual": "--color-action-primary-bg-hover-end",
+    "expected": "--color-button-primary-bg-hover-end"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/bg/default",
+    "reason": "Web code syntax --color-action-primary-bg-default does not follow the path.",
+    "actual": "--color-action-primary-bg-default",
+    "expected": "--color-button-primary-bg-default"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/bg/hover-start",
+    "reason": "Web code syntax --color-action-primary-bg-hover-start does not follow the path.",
+    "actual": "--color-action-primary-bg-hover-start",
+    "expected": "--color-button-primary-bg-hover-start"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/shadow/strong",
+    "reason": "Web code syntax --color-action-primary-shadow-strong does not follow the path.",
+    "actual": "--color-action-primary-shadow-strong",
+    "expected": "--color-button-primary-shadow-strong"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/shadow/soft",
+    "reason": "Web code syntax --color-action-primary-shadow-soft does not follow the path.",
+    "actual": "--color-action-primary-shadow-soft",
+    "expected": "--color-button-primary-shadow-soft"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/primary/text/default",
+    "reason": "Web code syntax --color-action-primary-text-default does not follow the path.",
+    "actual": "--color-action-primary-text-default",
+    "expected": "--color-button-primary-text-default"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/bg/default-start",
+    "reason": "Web code syntax --color-action-secondary-bg-default-start does not follow the path.",
+    "actual": "--color-action-secondary-bg-default-start",
+    "expected": "--color-button-secondary-bg-default-start"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/bg/default-end",
+    "reason": "Web code syntax --color-action-secondary-bg-default-end does not follow the path.",
+    "actual": "--color-action-secondary-bg-default-end",
+    "expected": "--color-button-secondary-bg-default-end"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/bg/hover",
+    "reason": "Web code syntax --color-action-secondary-bg-hover does not follow the path.",
+    "actual": "--color-action-secondary-bg-hover",
+    "expected": "--color-button-secondary-bg-hover"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/shadow/dark",
+    "reason": "Web code syntax --color-action-secondary-shadow-dark does not follow the path.",
+    "actual": "--color-action-secondary-shadow-dark",
+    "expected": "--color-button-secondary-shadow-dark"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/shadow/highlight",
+    "reason": "Web code syntax --color-action-secondary-shadow-highlight does not follow the path.",
+    "actual": "--color-action-secondary-shadow-highlight",
+    "expected": "--color-button-secondary-shadow-highlight"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/shadow/hover-strong",
+    "reason": "Web code syntax --color-action-secondary-shadow-hover-strong does not follow the path.",
+    "actual": "--color-action-secondary-shadow-hover-strong",
+    "expected": "--color-button-secondary-shadow-hover-strong"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/shadow/hover-soft",
+    "reason": "Web code syntax --color-action-secondary-shadow-hover-soft does not follow the path.",
+    "actual": "--color-action-secondary-shadow-hover-soft",
+    "expected": "--color-button-secondary-shadow-hover-soft"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/text/default",
+    "reason": "Web code syntax --color-action-secondary-text-default does not follow the path.",
+    "actual": "--color-action-secondary-text-default",
+    "expected": "--color-button-secondary-text-default"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/secondary/text/hover",
+    "reason": "Web code syntax --color-action-secondary-text-hover does not follow the path.",
+    "actual": "--color-action-secondary-text-hover",
+    "expected": "--color-button-secondary-text-hover"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/focus/ring",
+    "reason": "Web code syntax --color-action-focus-ring does not follow the path.",
+    "actual": "--color-action-focus-ring",
+    "expected": "--color-button-focus-ring"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/focus/ring-inner",
+    "reason": "Web code syntax --color-action-focus-ring-inner does not follow the path.",
+    "actual": "--color-action-focus-ring-inner",
+    "expected": "--color-button-focus-ring-inner"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/focus/ring-gap",
+    "reason": "Web code syntax --color-action-focus-ring-gap does not follow the path.",
+    "actual": "--color-action-focus-ring-gap",
+    "expected": "--color-button-focus-ring-gap"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/tertiary/text/default",
+    "reason": "Web code syntax --color-action-tertiary-text-default does not follow the path.",
+    "actual": "--color-action-tertiary-text-default",
+    "expected": "--color-button-tertiary-text-default"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/tertiary/bg/hover",
+    "reason": "Web code syntax --color-action-tertiary-bg-hover does not follow the path.",
+    "actual": "--color-action-tertiary-bg-hover",
+    "expected": "--color-button-tertiary-bg-hover"
+  },
+  {
+    "code": "ALL_SCOPES",
+    "set": "Color/Light",
+    "path": "button/link/text",
+    "reason": "Scoped to \"all\", so it appears in every property picker in Figma."
+  },
+  {
+    "code": "MISSING_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "button/link/text",
+    "reason": "No Web code syntax; Dev Mode shows no variable name.",
+    "expected": "--color-button-link-text"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/inverted/text/default",
+    "reason": "Web code syntax --color-action-inverted-text-default does not follow the path.",
+    "actual": "--color-action-inverted-text-default",
+    "expected": "--color-button-inverted-text-default"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/inverted/text/hover",
+    "reason": "Web code syntax --color-action-inverted-text-hover does not follow the path.",
+    "actual": "--color-action-inverted-text-hover",
+    "expected": "--color-button-inverted-text-hover"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/inverted/bg/hover",
+    "reason": "Web code syntax --color-action-inverted-bg-hover does not follow the path.",
+    "actual": "--color-action-inverted-bg-hover",
+    "expected": "--color-button-inverted-bg-hover"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "button/play/bg/white",
+    "reason": "Web code syntax --color-action-play-bg-white does not follow the path.",
+    "actual": "--color-action-play-bg-white",
+    "expected": "--color-button-play-bg-white"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "border/error",
+    "reason": "Web code syntax --color-border-disabled does not follow the path.",
+    "actual": "--color-border-disabled",
+    "expected": "--color-border-error"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "label/border/subtle",
+    "reason": "Web code syntax --color-label-border-white does not follow the path.",
+    "actual": "--color-label-border-white",
+    "expected": "--color-label-border-subtle"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Color/Light",
+    "path": "label/border/inverse",
+    "reason": "Web code syntax --color-label-border-transparent-white does not follow the path.",
+    "actual": "--color-label-border-transparent-white",
+    "expected": "--color-label-border-inverse"
+  },
+  {
+    "code": "CODE_SYNTAX_MISMATCH",
+    "set": "Spacing/sm",
+    "path": "space/container/block-y",
+    "reason": "Web code syntax --space-container-block does not follow the path.",
+    "actual": "--space-container-block",
+    "expected": "--space-container-block-y"
+  },
+  {
+    "code": "DUPLICATE_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "text/disabled",
+    "reason": "--color-text-disabled is used by 2 variables: Color/text/disabled, Color/text/error."
+  },
+  {
+    "code": "DUPLICATE_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "icon/success",
+    "reason": "--color-icon-success is used by 2 variables: Color/icon/success, Color/icon/error."
+  },
+  {
+    "code": "DUPLICATE_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "surface/brand/primary",
+    "reason": "--color-surface-brand-primary is used by 2 variables: Color/surface/brand/primary, Color/surface/brand/primary-deep."
+  },
+  {
+    "code": "DUPLICATE_CODE_SYNTAX",
+    "set": "Color/Light",
+    "path": "border/disabled",
+    "reason": "--color-border-disabled is used by 2 variables: Color/border/disabled, Color/border/error."
+  }
+]

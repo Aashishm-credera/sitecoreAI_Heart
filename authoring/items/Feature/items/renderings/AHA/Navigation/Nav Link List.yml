@@ -1,0 +1,75 @@
+﻿---
+ID: "9f015be0-c6d8-4976-9782-803764f38db8"
+Parent: "bd0eb4b9-78f9-4f9e-8052-24ab30d6a582"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/AHA/Navigation/Nav Link List
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: NavLinkList
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: office/32x32/graph_star.png
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query NavLinkListQuery($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        PrimaryLink: field(name: "PrimaryLink") { jsonValue }
+        ViewAllLink: field(name: "ViewAllLink") { jsonValue }
+        children(first: 20, includeTemplateIDs: ["{9BAEB4CB-A8B9-461A-9C3E-9CA94894FE7C}"]) {
+          results {
+            id
+            SecondaryLink: field(name: "SecondaryLink") { jsonValue }
+          }
+        }
+      }
+    }
+    
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: /sitecore/templates/Feature/AHA/Navigation/Nav Link List/Nav Link List
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{A9A562BD-3538-4667-8A99-597931BA0D4D}"
+- ID: "b4bbc0be-7619-4678-b2f7-947d84aa77a9"
+  Hint: Content Dependencies
+  Value: |
+    {07BB8ABE-7A1D-4AF2-B7D6-BF5140AAAF21}
+    {B0B5B0CD-6445-4FAE-A989-6CA9C50CC29A}
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='Nav Link List Folder']"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a9fc965b-78c2-4cba-b131-bad25bc39484"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "b10efecd-ed89-473a-9559-155e18c98277"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T091313Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4d2b8792-4cad-4f66-9521-6ff61230c11f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T091731Z

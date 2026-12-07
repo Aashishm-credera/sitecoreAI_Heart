@@ -1,0 +1,40 @@
+﻿---
+ID: "152b6357-b6b2-4cd2-b236-1018137c0ff2"
+Parent: "0928b41a-5cb6-43de-8c16-7f30a5e27c5e"
+Template: "0928b41a-5cb6-43de-8c16-7f30a5e27c5e"
+Path: /sitecore/templates/Feature/AHA/Page Content/Content Block/Content Block Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {4C16EB8F-56C7-4B90-BB92-DC8C2D57710E}
+    {0928B41A-5CB6-43DE-8C16-7F30A5E27C5E}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "8739c0bf-a45c-4bec-8291-b3812b079f64"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261022T081044Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b07ec8e9-3609-4455-bd4e-2c8c356e0ba2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T083341Z

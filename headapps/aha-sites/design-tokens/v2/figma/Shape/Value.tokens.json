@@ -1,0 +1,221 @@
+{
+  "radius": {
+    "xs": {
+      "$type": "number",
+      "$value": 4,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:4",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-xs)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:ef6fff4a36b3077246535691bc710f126a75a201/-1:-1",
+          "targetVariableName": "scale/4",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:5",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-sm)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:f2b09f8eec19470268aa77b624f1e89b02d50346/-1:-1",
+          "targetVariableName": "scale/8",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:6",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-md)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:687fa2091a6e5cc6b9f510696c39440e306057b0/-1:-1",
+          "targetVariableName": "scale/12",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:7",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-lg)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:cb6bbaab7585e6560395f12ab696e4b4797b0041/-1:-1",
+          "targetVariableName": "scale/16",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "xl": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:8",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-xl)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+          "targetVariableName": "scale/32",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "full": {
+      "$type": "number",
+      "$value": 9999,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:9",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-full)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:1e2b3f079fecfcca2a3eaf9220754e33fb6797ec/-1:-1",
+          "targetVariableName": "scale/9999",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "focus-ring": {
+      "$type": "number",
+      "$value": 18,
+      "$description": "Outer corner of the focus ring, so the ring stays concentric with the button and keeps its gap.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:264:3",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--radius-focus-ring)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:488899611e2c6214871423af42c389a4458a286c/-1:-1",
+          "targetVariableName": "scale/18",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    }
+  },
+  "stroke": {
+    "sm": {
+      "$type": "number",
+      "$value": 1,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:10",
+        "com.figma.scopes": [
+          "STROKE_FLOAT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--stroke-sm)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:34a0bbdb7b00be7bd8979068c8bc317bf0e792f7/-1:-1",
+          "targetVariableName": "scale/1",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": 2,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:11",
+        "com.figma.scopes": [
+          "STROKE_FLOAT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--stroke-md)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:fce7f677d400d53cddea92c7eabf354a9308cdd9/-1:-1",
+          "targetVariableName": "scale/2",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": 4,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:12",
+        "com.figma.scopes": [
+          "STROKE_FLOAT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--stroke-lg)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:ef6fff4a36b3077246535691bc710f126a75a201/-1:-1",
+          "targetVariableName": "scale/4",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    }
+  },
+  "border": {
+    "default": {
+      "$type": "number",
+      "$value": 1,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:237:13",
+        "com.figma.scopes": [
+          "STROKE_FLOAT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--border-default)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:34a0bbdb7b00be7bd8979068c8bc317bf0e792f7/-1:-1",
+          "targetVariableName": "scale/1",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Value"
+  }
+}

@@ -1,0 +1,29 @@
+﻿---
+ID: "f856ad8b-93f1-4b27-96c4-8ebbaa0854a2"
+Parent: "f4d6484c-d72f-4bb1-bcc2-48178cc3ae74"
+Template: "4c16eb8f-56c7-4b90-bb92-dc8c2d57710e"
+Path: /sitecore/content/AHA/Heart/Data/Content Blocks/Global Footer/Customer Service
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15c13892-3157-4abe-b62e-81b991a0411a"
+      Hint: Heading
+      Value: Customer Service
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261110T084156Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "81f005b4-0c6f-44a8-b747-f41bb5de29fc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261110T084427Z
+    - ID: "e240fd13-b8a4-4580-b3f9-1b3c6dba5502"
+      Hint: Description
+      Value: "1-800-242-8721"

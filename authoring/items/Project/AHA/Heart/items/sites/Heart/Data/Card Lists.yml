@@ -1,0 +1,23 @@
+﻿---
+ID: "1c34e7c5-0306-4257-89b4-7b1cd00c9534"
+Parent: "6f6c7916-2503-441e-8100-3483c737cef2"
+Template: "89950ff9-ac8e-4dc5-b705-cb9e86f83319"
+Path: /sitecore/content/AHA/Heart/Data/Card Lists
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T085016Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bcc20602-b916-43a2-9acc-99a28883a16b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261125T085024Z

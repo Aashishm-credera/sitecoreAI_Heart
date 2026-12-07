@@ -1,0 +1,37 @@
+﻿---
+ID: "d0ec9e31-204a-4969-9a86-de90b6495b88"
+Parent: "27d152da-5766-4895-a512-10e2aa177aa5"
+Template: "458ebcce-a86c-42cc-9160-66019cadf8d8"
+Path: /sitecore/content/AHA/Heart/Data/Emergency Messages/Emergency Message
+SharedFields:
+- ID: "114be359-9ea7-4df2-bb4d-34602db7caaf"
+  Hint: Icon
+  Value: "{865A622D-4E1C-433C-A780-201E57CF1B88}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T091432Z
+    - ID: "5810a72f-2a1e-4f1d-be6c-656076570a6f"
+      Hint: Message
+      Value: This is the emergency message of this emergency banner.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4466fe78-fb8a-4cd3-ab77-7f9d067d9187"
+    - ID: "999b0aec-9eb4-4e7a-b4d0-331d1bc57e06"
+      Hint: Link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{28D3CFB2-67D9-4697-BD26-2C6989D26F2E}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T103915Z

@@ -1,0 +1,16 @@
+/* Stories render with the live site's stylesheet, so a class that works here works on the page.
+ * Theme keys, custom variants and base styles belong in src/app/globals.css, not in this file. */
+@import "../src/app/globals.css";
+
+/* The Design/Tokens pages render every token, building each var() from tokens.ts at runtime, so
+ * Storybook ships the full set. globals.css stops the site from doing the same. */
+@source "../design-tokens/generated/tokens.ts";
+
+/* Story-only layout utilities used by the Container examples. */
+.section-pad-lg {
+  padding-block: var(--aha-spacing-inset-6xl);
+}
+.theme-muted {
+  background-color: var(--muted);
+  color: var(--muted-foreground);
+}

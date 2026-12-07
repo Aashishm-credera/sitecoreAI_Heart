@@ -1,0 +1,40 @@
+﻿---
+ID: "fca9b84f-f353-4143-a35e-234f9f3f311e"
+Parent: "c374111a-e69f-4e41-b98c-745fbb14cefd"
+Template: "5004c28a-323f-4298-b091-5f851f0f2b11"
+Path: /sitecore/content/AHA/Heart/Data/Utility Navigations/Global Utility Nav
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261112T093024Z
+    - ID: "303b4ce3-6814-4ca1-b7cf-22bc035a7282"
+      Hint: PrimaryLink
+      Value: |
+        <link linktype="internal" id="28d3cfb2-67d9-4697-bd26-2c6989d26f2e" anchor="" querystring="" target="" class="" text="Heart Attack &amp; Stroke Symptoms" title=""/>
+    - ID: "4a337adc-9f3e-4d49-a051-dc352e2bd121"
+      Hint: DomainDropdownDescription
+      Value: These sites are part of the American Heart Association ecosystem and open in a new tab
+    - ID: "5a122054-6500-4e9c-b807-075f64033fd1"
+      Hint: DomainDropdownHeading
+      Value: American Heart Sites
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dca6cc81-738f-42a2-909a-d07708a0b57d"
+    - ID: "9341d789-be3c-4dc6-8ec3-bd2f1d9f6727"
+      Hint: SecondaryLink
+      Value: |
+        <link linktype="internal" id="28d3cfb2-67d9-4697-bd26-2c6989d26f2e" anchor="" querystring="" target="" class="" text="Learn CPR" title=""/>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261112T100259Z

@@ -1,0 +1,36 @@
+﻿---
+ID: "9cc2d65c-57e6-41d8-8c91-40b1a3f6a8fc"
+Parent: "8d319d25-845b-48fd-b0ef-c5b3f8d79ce9"
+Template: "237cde73-1263-47f1-8d9e-c7019864aac8"
+Path: /sitecore/content/AHA/Heart/Data/Global Footers/Main Global Footer
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0930d18e-e2be-4102-8945-7b986cb0c845"
+      Hint: Logo
+      Value: |
+        <image mediaid="09f26d95-bc28-4a11-9a6a-cfba3443986b" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T170604Z
+    - ID: "653a905b-62e0-4e6c-a6f6-39e3de5fbaa0"
+      Hint: Description
+      Value: Together, we advance health & hope for every heart.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f8bd2fba-6b64-4518-874e-f19ad8e7a243"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "c1b1e7dd-458c-4201-b5ae-006e4055b067"
+      Hint: Heading
+      Value: American Heart Association resources
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261126T140730Z

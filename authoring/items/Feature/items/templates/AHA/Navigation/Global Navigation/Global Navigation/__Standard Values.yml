@@ -1,0 +1,53 @@
+﻿---
+ID: "8e61f4a2-5cd4-4945-abbd-69b4e557cbb7"
+Parent: "5208bc30-56a3-46f3-b601-57eddd1e1f33"
+Template: "5208bc30-56a3-46f3-b601-57eddd1e1f33"
+Path: /sitecore/templates/Feature/AHA/Navigation/Global Navigation/Global Navigation/__Standard Values
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a0c9b0a2-2dad-48ee-a20d-a993ebd2b9ab"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T084018Z
+    - ID: "35f7e04a-9386-4416-9e5b-2bb0834435c7"
+      Hint: BackAriaLabel
+      Value: Back to previous menu
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "660e7ae6-ad7e-45d4-b7a7-ea64b5351ae1"
+      Hint: LogoAriaLabel
+      Value: American Heart Association home
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dd4833e6-6478-4b01-a427-76ed8764fad9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "c0bab15b-6934-4954-8f77-382942ec3b24"
+      Hint: AriaLabel
+      Value: Main
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T090737Z
+    - ID: "e0c0e63e-df8c-4227-b7ec-477606f1943c"
+      Hint: OpenMenuAriaLabel
+      Value: Open menu
+    - ID: "ee656585-c524-420b-a182-544e05405d85"
+      Hint: CloseMenuAriaLabel
+      Value: Close menu

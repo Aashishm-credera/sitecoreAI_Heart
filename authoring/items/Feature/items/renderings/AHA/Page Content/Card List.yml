@@ -1,0 +1,82 @@
+﻿---
+ID: "856130dd-6a5f-4f56-b618-2cfb2ad844d7"
+Parent: "3c56fbd7-e056-4b22-b635-885a53419e51"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: /sitecore/layout/Renderings/Feature/AHA/Page Content/Card List
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: CardList
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: Office/32x32/elements4.png
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query CardList($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        Heading: field(name: "Heading") { jsonValue }
+        Description: field(name: "Description") { jsonValue }
+        Link: field(name: "Link") { jsonValue }
+        children(includeTemplateIDs: ["{7D53CEE2-47C3-4183-BBBD-80DC24E2BDB9}"]) {
+          results {
+            id
+            name
+            Title: field(name: "Title") { jsonValue }
+            Description: field(name: "Description") { jsonValue }
+            Image: field(name: "Image") { jsonValue }
+            Link: field(name: "Link") { jsonValue }
+            AdaptiveColor: field(name: "AdaptiveColor") { jsonValue }
+            Icon: field(name: "Icon") { jsonValue }
+            FocalPointX: field(name: "FocalPointX") { jsonValue }
+            FocalPointY: field(name: "FocalPointY") { jsonValue }
+          }
+        }
+      }
+    }
+    
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: /sitecore/templates/Feature/AHA/Page Content/Card/Card List
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{2D14DE5F-03F2-48D7-B5F1-3C732C6013F9}"
+- ID: "b4bbc0be-7619-4678-b2f7-947d84aa77a9"
+  Hint: Content Dependencies
+  Value: "{B0B5B0CD-6445-4FAE-A989-6CA9C50CC29A}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='Card List Folder']"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ccb76b9b-aa2c-4dec-8540-96177b089e85"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "b3ad8cbc-d748-49a1-a9ec-3a591c77354d"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261016T143029Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a34d88ce-f49e-4c0c-a3cd-0c4ad52a78ee"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261125T102025Z

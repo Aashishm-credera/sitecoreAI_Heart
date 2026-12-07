@@ -1,0 +1,23 @@
+﻿---
+ID: "218efbc4-080e-4b49-ac29-f0be024ed2fe"
+Parent: "01e094a4-be4a-45cc-a112-7324674921f5"
+Template: "ec14ed70-9416-4a23-80e7-191247f36c73"
+Path: /sitecore/content/AHA/Heart/Taxonomy/American Heart
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261207T090820Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e19abeb8-e908-4265-8749-8019de697265"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261207T090820Z

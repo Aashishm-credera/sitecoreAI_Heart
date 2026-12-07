@@ -1,0 +1,23 @@
+﻿---
+ID: "27d152da-5766-4895-a512-10e2aa177aa5"
+Parent: "6f6c7916-2503-441e-8100-3483c737cef2"
+Template: "3b6d5cbb-db81-4407-aa33-8010f26e61ed"
+Path: /sitecore/content/AHA/Heart/Data/Emergency Messages
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261109T091418Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "eae9abba-a322-4168-9eec-2a0537f075e9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261109T091418Z

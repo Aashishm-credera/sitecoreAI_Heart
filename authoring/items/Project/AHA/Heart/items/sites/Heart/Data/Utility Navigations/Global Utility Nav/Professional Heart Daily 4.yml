@@ -1,0 +1,37 @@
+﻿---
+ID: "a80d04db-a241-493d-a2af-a7a423897274"
+Parent: "fca9b84f-f353-4143-a35e-234f9f3f311e"
+Template: "e741e166-14fe-43fa-84b1-5bd28e0bf14e"
+Path: /sitecore/content/AHA/Heart/Data/Utility Navigations/Global Utility Nav/Professional Heart Daily 4
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "9050633a-5640-48fb-ac2c-788e47c054a6"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261112T094007Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "aeb83d2d-d5bc-424d-9d15-b5694cf21a63"
+    - ID: "907ec7c1-ecfd-483c-a2e4-ec4f6b2169a4"
+      Hint: Description
+      Value: For clinicians/researchers. Science news, journals, guidelines, conferences, and AHA membership info.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\karlo.tito.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261112T100221Z
+    - ID: "feb4ed58-681f-4d67-9c99-1829d9c39be7"
+      Hint: Link
+      Value: |
+        <link text="Professional Heart Daily" linktype="external" url="https://professional.heart.org" anchor="" target="" />

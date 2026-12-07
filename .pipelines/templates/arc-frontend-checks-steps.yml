@@ -1,0 +1,156 @@
+# Steps from aha-sites-frontend-checks.yml. The DEV deploy includes this file directly.
+parameters:
+  - name: appRoot
+    type: string
+  - name: nodeVersion
+    type: string
+    default: '24.16.0'
+  - name: npmCache
+    type: string
+    default: '$(Pipeline.Workspace)/.npm'
+  - name: playwrightBrowsers
+    type: string
+    default: '$(Pipeline.Workspace)/ms-playwright'
+  # Empty means always run. The head deploy passes the environment name and only DEV runs.
+  - name: environmentName
+    type: string
+    default: ''
+  # true on the DEV deploy so a failed check does not stop Arc: Build & Deploy.
+  - name: continueOnError
+    type: boolean
+    default: false
+ 
+# Each entry must be a step (script/task first). A ${{ if }} list item is not a step, so the
+# schema then rejects displayName and workingDirectory. Gate with condition instead.
+steps:
+  - task: UseNode@1
+    displayName: 'Use Node.js ${{ parameters.nodeVersion }}'
+    continueOnError: ${{ parameters.continueOnError }}
+    condition: and(succeeded(), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    inputs:
+      version: ${{ parameters.nodeVersion }}
+ 
+  - task: Cache@2
+    displayName: 'Cache npm'
+    continueOnError: ${{ parameters.continueOnError }}
+    condition: and(succeeded(), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    inputs:
+      key: 'npm | "$(Agent.OS)" | headapps/aha-sites/package-lock.json'
+      restoreKeys: |
+        npm | "$(Agent.OS)"
+      path: ${{ parameters.npmCache }}
+ 
+  - script: |
+      npm ci
+      echo "##vso[task.setvariable variable=depsInstalled]true"
+    displayName: 'Install dependencies'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeeded(), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    env:
+      npm_config_cache: ${{ parameters.npmCache }}
+ 
+  - script: 'npm run lint'
+    displayName: 'Lint'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm run format:check'
+    displayName: 'Check formatting'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: |
+      npm run sitecore-tools:generate-map
+      npm run sitecore-tools:build:offline
+      npm run typecheck
+    displayName: 'Type check'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm test'
+    displayName: 'Unit tests'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm run tokens:check'
+    displayName: 'Validate, test and generate design tokens'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm run tokens:breaking'
+    displayName: 'Fail on breaking token changes'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: git diff --exit-code -- design-tokens/generated design-tokens/reports src/design-system/tokens/generated src/app/globals.css
+    displayName: 'Verify generated token assets are committed'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm run icons:check'
+    displayName: 'Verify generated icon assets are committed'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - script: 'npm run build-storybook'
+    displayName: 'Build Storybook'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+ 
+  - task: Cache@2
+    displayName: 'Cache Playwright browser'
+    continueOnError: ${{ parameters.continueOnError }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    inputs:
+      key: 'playwright | "$(Agent.OS)" | headapps/aha-sites/package-lock.json'
+      path: ${{ parameters.playwrightBrowsers }}
+ 
+  - script: 'npm run playwright:install'
+    displayName: 'Install Playwright browser'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ parameters.playwrightBrowsers }}
+ 
+  - script: 'npm run test:storybook -- --reporter=default --reporter=junit --outputFile=test-results/storybook-junit.xml'
+    displayName: 'Accessibility and interaction tests'
+    continueOnError: ${{ parameters.continueOnError }}
+    workingDirectory: ${{ parameters.appRoot }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ parameters.playwrightBrowsers }}
+ 
+  - task: PublishTestResults@2
+    displayName: 'Publish accessibility and UI test results'
+    continueOnError: ${{ parameters.continueOnError }}
+    condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'), or(eq('${{ parameters.environmentName }}', ''), eq('${{ parameters.environmentName }}', 'DEV')))
+    inputs:
+      testResultsFormat: JUnit
+      testResultsFiles: test-results/storybook-junit.xml
+      searchFolder: ${{ parameters.appRoot }}
+      mergeTestResults: true
+      failTaskOnFailedTests: false
+      testRunTitle: Storybook accessibility and interaction tests
+
+
+ 
+    # # Downloadable copy of the same report for QA.
+    # - task: PublishPipelineArtifact@1
+    #   displayName: 'Publish accessibility and UI test report'
+    #   continueOnError: ${{ parameters.continueOnError }}
+    #   condition: and(succeededOrFailed(), eq(variables.depsInstalled, 'true'))
+    #   inputs:
+    #     targetPath: ${{ parameters.appRoot }}/test-results
+    #     artifactName: storybook-a11y-report
+    #     publishLocation: pipeline

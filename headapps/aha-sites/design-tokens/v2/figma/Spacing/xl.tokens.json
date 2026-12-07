@@ -1,0 +1,839 @@
+{
+  "space": {
+    "none": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "0px. No spacing.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:621:1331",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--space-none)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7910c97ad85a3a3247807cadc040c51bcd798db6/-1:-1",
+          "targetVariableName": "scale/0",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "stack": {
+      "3xs": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "2px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:71",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-3xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:fce7f677d400d53cddea92c7eabf354a9308cdd9/-1:-1",
+            "targetVariableName": "scale/2",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xs": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "4px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:72",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-2xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ef6fff4a36b3077246535691bc710f126a75a201/-1:-1",
+            "targetVariableName": "scale/4",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "8px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:73",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f2b09f8eec19470268aa77b624f1e89b02d50346/-1:-1",
+            "targetVariableName": "scale/8",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "12px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:74",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-sm)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:687fa2091a6e5cc6b9f510696c39440e306057b0/-1:-1",
+            "targetVariableName": "scale/12",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "16px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:75",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-md)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:cb6bbaab7585e6560395f12ab696e4b4797b0041/-1:-1",
+            "targetVariableName": "scale/16",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "20px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:76",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-lg)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbe833baa4083f2ee8b75521889c0f690f98f1eb/-1:-1",
+            "targetVariableName": "scale/20",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "24px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:77",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:69c9876d11aeda5a2d41816fb375d81ff0597bab/-1:-1",
+            "targetVariableName": "scale/24",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xl": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "28px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:78",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-2xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6165087cc483e675d2690cf04e3a8ffd301846a1/-1:-1",
+            "targetVariableName": "scale/28",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "3xl": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "32px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:79",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-3xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+            "targetVariableName": "scale/32",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "48px at every breakpoint. Gap between items stacked top to bottom (vertical auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:80",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-stack-4xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f626be98fe477961a70aeecfee17f4aad8223c0a/-1:-1",
+            "targetVariableName": "scale/48",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "inline": {
+      "3xs": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "2px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:81",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-3xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:fce7f677d400d53cddea92c7eabf354a9308cdd9/-1:-1",
+            "targetVariableName": "scale/2",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xs": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "4px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:82",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-2xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ef6fff4a36b3077246535691bc710f126a75a201/-1:-1",
+            "targetVariableName": "scale/4",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "8px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:83",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f2b09f8eec19470268aa77b624f1e89b02d50346/-1:-1",
+            "targetVariableName": "scale/8",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "12px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:84",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-sm)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:687fa2091a6e5cc6b9f510696c39440e306057b0/-1:-1",
+            "targetVariableName": "scale/12",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "16px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:85",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-md)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:cb6bbaab7585e6560395f12ab696e4b4797b0041/-1:-1",
+            "targetVariableName": "scale/16",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "20px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:86",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-lg)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbe833baa4083f2ee8b75521889c0f690f98f1eb/-1:-1",
+            "targetVariableName": "scale/20",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "24px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:87",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:69c9876d11aeda5a2d41816fb375d81ff0597bab/-1:-1",
+            "targetVariableName": "scale/24",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xl": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "28px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:88",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-2xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6165087cc483e675d2690cf04e3a8ffd301846a1/-1:-1",
+            "targetVariableName": "scale/28",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "3xl": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "32px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:89",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-3xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+            "targetVariableName": "scale/32",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "48px at every breakpoint. Gap between items side by side (horizontal auto-layout).",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:90",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-4xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f626be98fe477961a70aeecfee17f4aad8223c0a/-1:-1",
+            "targetVariableName": "scale/48",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "overlap": {
+        "$type": "number",
+        "$value": -8,
+        "$description": "-8px at every breakpoint. Overlap between items side by side, e.g. the avatar stack in Donation Banner.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:91",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inline-overlap)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:87d4a3db0a544171a11049c2ac34facfd31afd12/-1:-1",
+            "targetVariableName": "scale/neg-8",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "container": {
+      "compact": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "Padding inside compact cards (Search Result). 16px, 12px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:92",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-container-compact)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:cb6bbaab7585e6560395f12ab696e4b4797b0041/-1:-1",
+            "targetVariableName": "scale/16",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "standard": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Padding inside standard cards (Media + Content, Simple, Hero). 20px, 16px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:93",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-container-standard)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbe833baa4083f2ee8b75521889c0f690f98f1eb/-1:-1",
+            "targetVariableName": "scale/20",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "feature": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "Padding inside feature cards and banners (Icon, Numbered, Contact Info, Board Member, Image Banner). 28px, 24px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:94",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-container-feature)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6165087cc483e675d2690cf04e3a8ffd301846a1/-1:-1",
+            "targetVariableName": "scale/28",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "block-y": {
+        "$type": "number",
+        "$value": 64,
+        "$description": "Top and bottom padding inside content blocks (Media + Content). Sides use grid/margin. 64px, 16px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:95",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-container-block)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:eeabafcfba38831eb0e9f76abcfd002a8669c14c/-1:-1",
+            "targetVariableName": "scale/64",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "block-x": {
+        "$type": "number",
+        "$value": 64,
+        "$description": "Side padding inside content blocks (Media + Content). 64px, 32px on md, 16px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:722:890",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-container-block-x)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:eeabafcfba38831eb0e9f76abcfd002a8669c14c/-1:-1",
+            "targetVariableName": "scale/64",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "layout": {
+      "media-gap": {
+        "$type": "number",
+        "$value": 112,
+        "$description": "Gap between media and content in content blocks. Side by side at xl and lg, stacked at md and sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:96",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-layout-media-gap)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ec7cd28af0e8e549de6ab309941a3d317b33937d/-1:-1",
+            "targetVariableName": "scale/112",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "actions-gap": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "Gap between text and the buttons below it in content blocks. 32px, 24px on sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:97",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-layout-actions-gap)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+            "targetVariableName": "scale/32",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "card-media-gap": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Gap between media and content in stacked (vertical) cards. Matches card padding: 20 at xl/lg/md, 16 at sm.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:781:2875",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-layout-card-media-gap)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbe833baa4083f2ee8b75521889c0f690f98f1eb/-1:-1",
+            "targetVariableName": "scale/20",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "section": {
+      "inset-y": {
+        "$type": "number",
+        "$value": 128,
+        "$description": "Top and bottom padding of a page section (Hero Image Banner). 0 on sm, where the image sits on top. Sides use grid/margin.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:98",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-section-inset-y)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c29cbb08cd6fe1edb0483da619d38293720fc614/-1:-1",
+            "targetVariableName": "scale/128",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    },
+    "inset": {
+      "3xs": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "2px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:199",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-3xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:fce7f677d400d53cddea92c7eabf354a9308cdd9/-1:-1",
+            "targetVariableName": "scale/2",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xs": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "4px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:200",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-2xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ef6fff4a36b3077246535691bc710f126a75a201/-1:-1",
+            "targetVariableName": "scale/4",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "8px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:201",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-xs)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f2b09f8eec19470268aa77b624f1e89b02d50346/-1:-1",
+            "targetVariableName": "scale/8",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "sm": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "12px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:202",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-sm)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:687fa2091a6e5cc6b9f510696c39440e306057b0/-1:-1",
+            "targetVariableName": "scale/12",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "md": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "16px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:203",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-md)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:cb6bbaab7585e6560395f12ab696e4b4797b0041/-1:-1",
+            "targetVariableName": "scale/16",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "lg": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "20px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:204",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-lg)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bbe833baa4083f2ee8b75521889c0f690f98f1eb/-1:-1",
+            "targetVariableName": "scale/20",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "24px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:205",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:69c9876d11aeda5a2d41816fb375d81ff0597bab/-1:-1",
+            "targetVariableName": "scale/24",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "2xl": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "28px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:206",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-2xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6165087cc483e675d2690cf04e3a8ffd301846a1/-1:-1",
+            "targetVariableName": "scale/28",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "3xl": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "32px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:207",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-3xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+            "targetVariableName": "scale/32",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "4xl": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "48px at every breakpoint. Padding: space between a container edge and its content.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:683:208",
+          "com.figma.scopes": [
+            "GAP"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--space-inset-4xl)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f626be98fe477961a70aeecfee17f4aad8223c0a/-1:-1",
+            "targetVariableName": "scale/48",
+            "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "xl"
+  }
+}

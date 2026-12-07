@@ -1,0 +1,43 @@
+﻿---
+ID: "a94dc71c-f4f7-4ca4-9b53-940ccae67516"
+Parent: "5f0d7699-9ac4-4520-b9fa-12c17a2da7f0"
+Template: "7d53cee2-47c3-4183-bbbd-80dc24e2bdb9"
+Path: /sitecore/content/AHA/Heart/Data/Cards/Global Navigation/Take a Health Assessment
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261111T130127Z
+    - ID: "43dd217d-ca0e-4432-9b05-f86843f50fd7"
+      Hint: Link
+      Value: |
+        <link linktype="internal" id="28d3cfb2-67d9-4697-bd26-2c6989d26f2e" anchor="" querystring="" target="" class="" text="" title=""/>
+    - ID: "58348412-2499-40de-9603-b408ca089b25"
+      Hint: AdaptiveColor
+      Value: #495C46E5
+    - ID: "5f879196-0de5-43e2-bd18-7ed46734414f"
+      Hint: Title
+      Value: Take a Health Assessment
+    - ID: "859fc4fa-a3a5-4531-b880-2d0a3b4c84e6"
+      Hint: Image
+      Value: |
+        <image mediaid="0892c67d-20e8-4fb7-b893-ea75b49d55cb" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b680daf0-1182-40c9-8626-4f6823d501da"
+    - ID: "9899513f-58d4-4e92-bd3e-4ac0358a90b9"
+      Hint: Description
+      Value: Lorem ipsum dolor sit amet consectetur. Scelerisque ipsum risus pharetra mauris elit.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\rossandro.delacruz.consultant@heart.org
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261111T140616Z

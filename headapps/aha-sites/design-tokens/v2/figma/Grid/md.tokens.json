@@ -1,0 +1,58 @@
+{
+  "grid": {
+    "columns": {
+      "$type": "number",
+      "$value": 8,
+      "$description": "Column count. Link to a layout grid's column count.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:251:3",
+        "com.figma.codeSyntax": {
+          "WEB": "var(--grid-columns)"
+        }
+      }
+    },
+    "margin": {
+      "$type": "number",
+      "$value": 32,
+      "$description": "Page margin. Fixed per breakpoint; link to a layout grid's margin.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:251:4",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--grid-margin)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:2a2b859c8db740f573a4824fd9b045928cbe638c/-1:-1",
+          "targetVariableName": "scale/32",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    },
+    "gutter": {
+      "$type": "number",
+      "$value": 24,
+      "$description": "Space between columns. Link to a layout grid's gutter.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:251:5",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--grid-gutter)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:69c9876d11aeda5a2d41816fb375d81ff0597bab/-1:-1",
+          "targetVariableName": "scale/24",
+          "targetVariableSetId": "VariableCollectionId:45046e4ba59c561e5574c8cb14a9f50d28813f27/-1:-1",
+          "targetVariableSetName": "Primitives"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "md"
+  }
+}
